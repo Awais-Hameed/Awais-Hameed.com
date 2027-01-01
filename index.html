@@ -1,819 +1,487 @@
-<!DOCTYPE html>
-<html lang="en">
-  <head>
-    <title>Awais Hameed Portfolio</title>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-    
-    <link href="https://fonts.googleapis.com/css?family=Poppins:100,200,300,400,500,600,700,800,900" rel="stylesheet">
-
-    <link rel="stylesheet" href="css/open-iconic-bootstrap.min.css">
-    <link rel="stylesheet" href="css/animate.css">
-    
-    <link rel="stylesheet" href="css/owl.carousel.min.css">
-    <link rel="stylesheet" href="css/owl.theme.default.min.css">
-    <link rel="stylesheet" href="css/magnific-popup.css">
-
-    <link rel="stylesheet" href="css/aos.css">
-
-    <link rel="stylesheet" href="css/ionicons.min.css">
-    
-    <link rel="stylesheet" href="css/flaticon.css">
-    <link rel="stylesheet" href="css/icomoon.css">
-    <link rel="stylesheet" href="css/style.css">
-
-
-
-<style>
-
-/*======================================
-//--//-->   ABOUT
-======================================*/
-
-.about-mf .box-shadow-full {
-  padding-top: 4rem;
-  padding-bottom: 4rem;
-}
-
-.about-mf .about-img {
-  margin-bottom: 2rem;
-}
-
-.about-mf .about-img img {
-  margin-left: 10px;
-}
-
-
-.skill-mf .progress {
-  /* background-color: #cde1f8; */
-  margin: .5rem 0 1.2rem 0;
-  border-radius: 0;
-  height: .7rem;
-}
-
-.skill-mf .progress .progress-bar {
-  height: .7rem;
-  background-color: #ffbd39;
-}
-
-
-/* Animation styles */
-#typing-animation {
-  position: relative;
-  font-size: 30px;
-  font-weight: bold;
-  color: rgb(255, 255, 255);
-  overflow: hidden;
-  white-space: nowrap;
-  animation: typing 3s steps(20, end) infinite;
-}
-
-#typing-animation:before {
-  content: "";
-  /* position: absolute; */
-  top: 0;
-  left: 0;
-  width: 0;
-  height: 100%;
-  background-color: #ccc;
-  animation: typing-cursor 0.5s ease-in-out infinite;
-}
-
-@keyframes typing {
-  from {
-    width: 0;
-  }
-  to {
-    width: 100%;
-  }
-}
-
-@keyframes typing-cursor {
-  from {
-    width: 5px;
-  }
-  to {
-    width: 0;
-  }
-}
-
-
-/* project image zoom effect */
-
-.zoom-effect {
-  overflow: hidden;
-  transition: transform 0.3s ease-out;
-}
-
-.zoom-effect:hover {
-  transform: scale(1.1);
-}
-
-
-</style>
-
-
-  </head>
-  <body data-spy="scroll" data-target=".site-navbar-target" data-offset="300">
-	  
-	  
-    <nav class="navbar navbar-expand-lg navbar-dark ftco_navbar ftco-navbar-light site-navbar-target" id="ftco-navbar">
-	    <div class="container">
-	      <a class="navbar-brand" href="index.html">Awais Hameed</a>
-	      <button class="navbar-toggler js-fh5co-nav-toggle fh5co-nav-toggle" type="button" data-toggle="collapse" data-target="#ftco-nav" aria-controls="ftco-nav" aria-expanded="false" aria-label="Toggle navigation">
-	        <span class="oi oi-menu"></span> Menu
-	      </button>
-
-	      <div class="collapse navbar-collapse" id="ftco-nav">
-	        <ul class="navbar-nav nav ml-auto">
-	          <li class="nav-item"><a href="#home-section" class="nav-link"><span>Home</span></a></li>
-	          <li class="nav-item"><a href="#about-section" class="nav-link"><span>About</span></a></li>
-	          <li class="nav-item"><a href="#resume-section" class="nav-link"><span>Resume</span></a></li>
-	          <li class="nav-item"><a href="#project-section" class="nav-link"><span>Projects</span></a></li>
-	          <li class="nav-item"><a href="#contact-section" class="nav-link"><span>Contact</span></a></li>
-	        </ul>
-	      </div>
-	    </div>
-	  </nav>
-	  <section id="home-section" class="hero">
-		  <div class="home-slider  owl-carousel">
-	       <div class="slider-item ">
-	      	<div class="overlay"></div>
-	         <div class="container">
-	          <div class="row d-md-flex no-gutters slider-text align-items-end justify-content-end" data-scrollax-parent="true">
-	          	<div class="one-third js-fullheight order-md-last img" style="background-image:url(images/aifaceswap-a9f09e60cbb9ed7f9a755546780fb526-fotor-bg-remover-20250401142248.png);">
-	          	 <div class="overlay"></div>
-	          	</div>
-		          <div class="one-forth d-flex  align-items-center ftco-animate" data-scrollax=" properties: { translateY: '70%' }">
-		          	<div class="text">
-		          		<span class="subheading">Hello!</span>
-			            <h1 class="mb-4 mt-3">I'm <span>Awais Hameed</span></h1>
-
-						<!-- Element to contain animated typing -->
-						<span id="typing-animation"></span>
-
-						<script>
-
-						// Initialize the typing animation
-						const typingAnimationElement = document.getElementById('typing-animation');
-
-						// Create an array of typing text
-						const typingTexts = [
-						'Local SEO Specialist  ',
-						'website design  ',
-						'Google my Business Specialist   ',
-						];
-
-						// Create a function to display the typing animation for a given text
-						function playTypingAnimation(text) {
-						// Loop through each character and add it to the element
-						for (let i = 0; i < text.length; i++) {
-							setTimeout(() => {
-							typingAnimationElement.textContent += text[i];
-							}, i * 200); // Increase the delay to slow down the typing animation
-						}
-
-						// Once the animation is complete, reset the text and start over
-						setTimeout(() => {
-							typingAnimationElement.textContent = '';
-							playTypingAnimation(typingTexts[(typingTexts.indexOf(text) + 1) % typingTexts.length]);
-						}, text.length * 200);
-						}
-
-						// Start the typing animation loop
-						playTypingAnimation(typingTexts[0]);
-
-						</script>
-
-						<br>
-						<br>
-			            <h2>Digital marketer</h2>
-						<!-- <h2 class="d-flex" style="margin-bottom: 0">With over 5 years of experience</h2> -->
-						<!-- <br> -->
-			            <p><a href="https://www.linkedin.com/in/awais-hameed093/" class="btn btn-primary py-3 px-4">linkedin.</a> 
-							<!-- <a href="https://github.com/rishabhnmishra" class="btn btn-white btn-outline-white py-3 px-4">My works</a></p> -->
-		            </div>
-		          </div>
-	        	</div>
-	        </div>
-	      </div>
-		</div>
-    </section>
-
-
-
-    <section class="ftco-about img ftco-section ftco-no-pb" id="about-section">
-    	<div class="container">
-			<div class="row">
-				<div class="row d-flex align-items-stretch">
-				<!-- <div class="row d-flex"> -->
-					<div class="col-md-6 col-lg-5 d-flex">
-						<div class="img-about img d-flex align-items-stretch">
-							<div class="overlay">
-								<div class="row">
-									<div class="col-sm-6 col-md-5">
-									  <div class="about-img">
-										<img src="images/about-me.jpg" class="img-fluid rounded b-shadow-a" alt="">
-									  </div>
-									</div>
-									<!-- Details next to profile image -->
-									<div class="col-sm-6 col-md-7">
-									  <div class="about-info">
-										<p><span class="title-s">Name: </span> <span>Awais Hameed</span></p>
-										<p><span class="title-s">Job Role: </span> <span>Digital Markting</span></p>
-										<p><span class="title-s">Experience: </span> <span>4 Years 3 Months</span></p>
-										<p><span class="title-s">Address: </span> <span>johar town lahore</span></p>
-									  </div>
-									</div>
-								  </div>
-
-								<div class="skill-mf">
-									<p class="title-s">Skills</p>
-									<span>digital marketing</span> <span class="pull-right">95%</span>
-									<div class="progress">
-										<div class="progress-bar" role="progressbar" style="width: 95%;" aria-valuenow="95" aria-valuemin="0"
-											aria-valuemax="100"></div>
-									</div>
-									
-									<span>Local SEO</span> <span class="pull-right">85%</span>
-									<div class="progress">
-										<div class="progress-bar" role="progressbar" style="width: 85%" aria-valuenow="85" aria-valuemin="0"
-											aria-valuemax="100"></div>
-									</div>
-									
-									<span>ppc ADS</span> <span class="pull-right">90%</span>
-									<div class="progress">
-										<div class="progress-bar" role="progressbar" style="width: 90%" aria-valuenow="90" aria-valuemin="0"
-											aria-valuemax="100"></div>
-									</div>
-									
-									<span>website designing</span> <span class="pull-right">85%</span>
-									<div class="progress">
-										<div class="progress-bar" role="progressbar" style="width: 85%" aria-valuenow="85" aria-valuemin="0"
-											aria-valuemax="100"></div>
-									</div>
-									
-									<span>GBP</span> <span class="pull-right">80%</span>
-									<div class="progress">
-										<div class="progress-bar" role="progressbar" style="width: 80%" aria-valuenow="80" aria-valuemin="0"
-											aria-valuemax="100"></div>
-									</div>
-								</div>
-							</div>
-						</div>
-					</div>
-					
-					<div class="col-md-6 col-lg-7 pl-lg-5 pb-5">
-						<div class="row justify-content-start pb-3">
-							<div class="col-md-12 heading-section ftco-animate">
-								
-								<h1 class="big">About</h1>
-								<h2 class="mb-4">About Me</h2>
-								
-								<p>With over 4 years and 3 months of experience in digital marketing, I specialize in SEO, PPC, content marketing, and social media strategy. I create data-driven campaigns that boost brand visibility and drive customer engagement. My expertise in analytics ensures strategies are optimized for maximum ROI. Passionate about staying ahead of industry trends, I deliver impactful results for businesses across diverse sectors..</p>
-								<ul class="about-info mt-4 px-md-0 px-2">
-									<!-- <li class="d-flex"><span>Profile:</span> <span>Data Science &amp; Analytics</span></li>
-									<li class="d-flex"><span>Domain:</span> <span>Retail, Ecommerce, BFSI &amp; Digital Marketing</span></li> -->
-									<li class="d-flex"><span>Education:</span> <span>BS computer science</span></li>
-									<li class="d-flex"><span>Language:</span> <span>English, Hindi, Urdu</span></li>
-									<li class="d-flex"><span>Tools:</span> <span>Google Analytics, Ahrefs, SEMrush &amp; Google Search Console</span></li>
-									<li class="d-flex"><span>Other Skills:</span> <span>Cloud, PySpark, Excel, Git, JIRA, Google Analytics &amp; SEO</span></li>
-									<li class="d-flex"><span>Interest:</span> <span>Traveling, Travel Photography, Teaching</span></li>
-									
-								</ul>
-							</div>
-						</div>
-
-
-						<div class="counter-wrap ftco-animate d-flex mt-md-3">
-							<div class="text">
-								<p class="mb-4">
-									<span class="number" data-number="32">0</span> <span>+</span>
-									<span>&nbsp; Projects completed</span>
-								</p>
-								<p><a href="https://www.linkedin.com/in/awais-hameed093/" class="btn btn-primary py-3 px-3">LinkedIn</a></p>
-							</div>
-						</div>
-					</div>
-				</div>
-			</div>
-		</div>
-    </section>
-
-
-
-	
-    <section class="ftco-section ftco-no-pb" id="resume-section">
-    	<div class="container">
-    		<div class="row justify-content-center pb-5">
-          <div class="col-md-10 heading-section text-center ftco-animate">
-          	<h1 class="big big-2">Resume</h1>
-            <h2 class="mb-4">Resume</h2>
-            <p>"I’m a Digital Marketing Expert with over 4 years of experience, specializing in data-driven strategies that drive online growth. With a strong focus on trends and digital tools, I’ve consistently delivered impactful results for businesses.".</p>
-          </div>
-        </div>
-
-		<div class="row">
-			<h1 class="big-4">Experience</h1>
-			<div class="underline"></div>
-		</div>
-		<br>
-		
-		<div class="row">
-				<div class="col-md-6">
-					<div class="resume-wrap ftco-animate">
-						<span class="date">2021-Present</span>
-						<h2>Digital Markting</h2>
-						<span class="position">Expert</span>
-						<p class="mt-4">Aspire Digital Boost
-							<ul>
-								<li>Successfully managed and executed digital marketing campaigns for Aspire Digital Boost, increasing brand visibility and customer engagement.</li>
-								<li>Contributed to the growth of Kar Digital Marketing by implementing targeted strategies that boosted online presence and lead generation.</li>
-								<li>Developed and implemented data-driven marketing strategies for Aspire Digital Boost, leading to measurable improvements in ROI and customer acquisition.</li>
-							</ul>
-						</p>
-					</div>
-
-				</div>
-
-				<div class="col-md-6">
-					<div class="resume-wrap ftco-animate">
-						<span class="date">2018-2021</span>
-						<h2>Digital Markting</h2>
-						<span class="position">Expert</span>
-						<p class="mt-4">roku (Digital markting company)
-							<ul>
-								<li>Optimized Google My Business listings to improve local search visibility and increase foot traffic for clients.</li>
-								<li>Consistently updated business information, hours, and photos to enhance online presence and engage with customers</li>
-								<li>Monitored customer reviews and feedback, ensuring prompt responses and fostering a positive online reputation.</li>
-							</ul>
-						</p>
-					</div>
-
-				</div>
-			</div>
-
-		<br>
-		<br>
-
-		<div class="row">
-			<h1 class="big-4">Education</h1>
-			<div class="underline"></div>
-		</div>
-		<br>
-		
-			<div class="row">
-    			<div class="col-md-6">
-    				<div class="resume-wrap ftco-animate">
-    					<span class="date">2014-2018</span>
-    					<h2>Bachelor of Engineering</h2>
-    					<span class="position">Visvesvaraya Technological University</span>
-    					<p class="mt-4">Grade: First class distinction.</p>
-    				</div>
-    			</div>
-
-    			<div class="col-md-6">
-    				<div class="resume-wrap ftco-animate">
-    					<span class="date">2012-2013</span>
-    					<h2>Higher Secondary School</h2>
-    					<span class="position">Govt High School</span>
-    					<p class="mt-4">Grade: First class distinction.</p>
-    				</div>
-				</div>
-    		</div>
-
-    	</div>
-    </section>
-
-   
-       
-	<br>
-		<!-- added justify-content-center to center align the last two projects -->
-		<div class="row d-flex justify-content-center">  
-			<div class="col-md-4 d-flex ftco-animate">
-	
-			</div>
-			<div class="col-md-4 d-flex ftco-animate">
-			
-			</div>
-		 </div>
-	  </div>
-    </section>
-
-	<section class="ftco-section ftco-no-pt ftco-no-pb ftco-counter img" id="section-counter">
-      <div class="container">
-		<div class="row d-md-flex align-items-center">
-          <div class="col-md d-flex justify-content-center counter-wrap ftco-animate">
-            <div class="block-18">
-              <div class="text">
-                <strong class="number" data-number="87">0</strong>
-                <span>Achievements</span>
-              </div>
-            </div>
-          </div>
-          <div class="col-md d-flex justify-content-center counter-wrap ftco-animate">
-            <div class="block-18">
-              <div class="text">
-                <strong class="number" data-number="30">0</strong>
-                <span>Projects</span>
-              </div>
-            </div>
-          </div>
-
-          <div class="col-md d-flex justify-content-center counter-wrap ftco-animate">
-            <div class="block-18">
-              <div class="text">
-                <strong class="number" data-number="92%">0</strong>
-                <span>successful</span>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-	
-	  <div class="ftco-section ftco-hireme img margin-top" style="background-image: url(images/bg_1.jpg)">
-			<!-- <div class="container"> -->
-				<div class="row justify-content-center">
-					<div class="col-md-7 ftco-animate text-center">
-						<h2>More projects on<span> Github  </span> </h2>
-						<div class="heading"> <h4> I love to solve business problems and uncover hidden data stories </h4>
-						<br>
-						<p><=coming soon</a></p>
-						</div>
-					</div>
-				</div>
-			<!-- </div> -->
-		</div>
-	</section>
-
-
-
-    <section class="ftco-section contact-section ftco-no-pb" id="contact-section">
-      <div class="container">
-      	<div class="row justify-content-center mb-5 pb-3">
-          <div class="col-md-7 heading-section text-center ftco-animate">
-            <h1 class="big big-2">Contact</h1>
-            <h2 class="mb-4">Contact Me</h2>
-            <p>Below are the details to reach out to me!</p>
-          </div>
-        </div>
-
-        <div class="row d-flex contact-info mb-5">
-          <div class="col-md-6 col-lg-3 d-flex ftco-animate">
-          	<div class="align-self-stretch box p-4 text-center">
-          		<div class="icon d-flex align-items-center justify-content-center">
-          			<span class="icon-map-signs"></span>
-          		</div>
-          		<h3 class="mb-4">Address</h3>
-	            <p>Lahore, Pakistan</p>
-	          </div>
-          </div>
-          <div class="col-md-6 col-lg-3 d-flex ftco-animate">
-          	<div class="align-self-stretch box p-4 text-center">
-          		<div class="icon d-flex align-items-center justify-content-center">
-          			<span class="icon-whatsapp"></span>
-          		</div>
-          		<h3 class="mb-4">Contact Number</h3>
-	            <p><a href="tel://03051115093">+923051115093</a></p>
-	          </div>
-          </div>	
-           
-		<div class="col-md-6 col-lg-3 d-flex ftco-animate">
-          	<div class="align-self-stretch box p-4 text-center">
-          		<div class="icon d-flex align-items-center justify-content-center">
-          			<span class="icon-paper-plane"></span>
-          		</div>
-          		<h3 class="mb-4">Email Address</h3>
-	            <p><a href="awaislinkbuilder72@gmail.com">awaislinkbuilder72@gmail.com</a></p>
-	          </div>
-          </div>
-          <div class="col-md-6 col-lg-3 d-flex ftco-animate">
-          	<div class="align-self-stretch box p-4 text-center">
-          		<div class="icon d-flex align-items-center justify-content-center">
-          			<span class="icon-globe"></span>
-          		</div>
-          		<h3 class="mb-4">Download Resume</h3>
-	            <p><a href="#">Comeing sooon</a></p>
-	          </div>
-          </div>
-
-		  <div class="container">
-			<br>
-			<br>
-				<br>
-					<ul class="ftco-footer-social list-unstyled d-flex justify-content-center align-items-center mb-0">
-					  <li class="ftco-animate normal-txt">Find me on  </li>
-					  <li class="ftco-animate"><a href="https://www.linkedin.com/in/awais-link-builder-972495341/"><span class="icon-linkedin"></span></a></li>  
-					  <!-- <li class="ftco-animate"><a href="https://x.com/awaisHameed093"><span class="icon-X"></span></a></li> -->
-					  <li class="ftco-animate"><a href= https://www.facebook.com/profile.php?id=61564652276878><span class="icon-facebook"></span></a></li>
-				      <!-- <li class="ftco-animate"><a href="https://www.instagram.com/rishabhnmishra/"><span class="icon-instagram"></span></a></li> -->
-					</ul>
-				<br>
-		   </div>
-   </div>
- </section>
-
-
- 
-	
-    <footer class="ftco-footer ftco-section">
-		<div class="container">
-		  <div class="row">
-			<div class="col-md-12 text-center">
-  
-			  <p><!-- Link back to Colorlib can't be removed. Template is licensed under CC BY 3.0. -->
-	Copyright &copy;<script>document.write(new Date().getFullYear());</script> All rights reserved | This template is made with <i class="icon-heart color-danger" aria-hidden="true"></i> by <a href="https://colorlib.com" target="_blank">Colorlib</a>
-	<!-- Link back to Colorlib can't be removed. Template is licensed under CC BY 3.0. --></p>
-			</div>
-		  </div>
-		</div>
-	  </footer>
-
-
-  <!-- loader -->
-  <div id="ftco-loader" class="show fullscreen"><svg class="circular" width="48px" height="48px"><circle class="path-bg" cx="24" cy="24" r="22" fill="none" stroke-width="4" stroke="#eeeeee"/><circle class="path" cx="24" cy="24" r="22" fill="none" stroke-width="4" stroke-miterlimit="10" stroke="#F96D00"/></svg></div>
-
-
-  <script src="js/jquery.min.js"></script>
-  <script src="js/jquery-migrate-3.0.1.min.js"></script>
-  <script src="js/popper.min.js"></script>
-  <script src="js/bootstrap.min.js"></script>
-  <script src="js/jquery.easing.1.3.js"></script>
-  <script src="js/jquery.waypoints.min.js"></script>
-  <script src="js/jquery.stellar.min.js"></script>
-  <script src="js/owl.carousel.min.js"></script>
-  <script src="js/jquery.magnific-popup.min.js"></script>
-  <script src="js/aos.js"></script>
-  <script src="js/jquery.animateNumber.min.js"></script>
-  <script src="js/scrollax.min.js"></script>
-  
-  <script src="js/main.js"></script>
-    
-  </body>
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>Awais Hameed | Portfolio</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Awais Hameed | E-commerce Management &amp; Profit Tracking</title>
+<meta name="description" content="Work with Awais Hameed on Amazon FBA sourcing, eBay, Etsy and Walmart operations, and Shopify storefronts. Explore sample dashboards and estimate your margin.">
+<meta name="theme-color" content="#0b0a20">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 54 54'%3E%3Crect width='54' height='54' fill='%230b0a20' rx='12'/%3E%3Cpath d='M6 42L26 10l20 32h-9L26 24 15 42Z' fill='%23ff9445'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600;700&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Sora:wght@500;600;700&amp;display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#0b0a21;--deep:#08071a;--ink:#f6f5ff;--muted:#bbb7d9;--lav:#ab9bff;--hot:#ff984b;--green:#49e4af;--thin:#afa5f123;--card:#171437;--card2:#26214f;--bar:#0c0a26ed;--mono:"JetBrains Mono",Consolas,monospace;--display:Sora,"Segoe UI",system-ui,sans-serif;--glow:#ff7a2929}
+:root.light{color-scheme:light;--bg:#f6f6ff;--deep:#ececfa;--ink:#161333;--muted:#514d70;--lav:#6252cb;--hot:#b54506;--green:#08795c;--thin:#25205822;--card:white;--card2:#e5e3ff;--bar:#f6f6fff5}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:86px}
+body{background:var(--bg);color:var(--ink);font:500 16px/1.65 "Plus Jakarta Sans",Arial,sans-serif;margin:0;overflow-wrap:break-word}
+button,input,select{color:inherit;font:inherit}
+a,button{color:inherit;text-decoration:none;cursor:pointer}
+button{border:none;background:none;padding:0}
+a,button,.panel{transition:color .2s,background-color .2s,transform .2s}
+a:hover{color:var(--hot)}
+:focus-visible{outline:3px solid var(--hot);outline-offset:3px}
+.wrap{width:min(1320px,93%);margin:auto}
+.flex,.brand,.btn,.links,.buttons,.badge,.flags,.tabs,.stats,.quick,.ticker,.group,.platforms,.actions,.card strong{display:flex;align-items:center}
+.flex{justify-content:space-between;gap:10px}
+.buttons,.actions,.platforms{flex-wrap:wrap;gap:12px}
+h1,h2,h3,h4,p,figure,ul{margin:0}
+h1,h2,h3,h4,strong,.value,.large{font-family:var(--display);font-weight:600;line-height:1.09;letter-spacing:-.045em}
+h1{font-size:clamp(38px,4.3vw,64px);line-height:.98;letter-spacing:-.066em;margin:17px 0 28px}
+h2{font-size:clamp(34px,3.6vw,54px);letter-spacing:-.058em;margin:14px 0 18px}
+h3{font-size:clamp(20px,1.65vw,25px);margin:16px 0 9px}
+h4{font-size:17px}
+p,li{color:var(--muted)}
+p{max-width:66ch}
+em{font-style:normal;color:var(--lav)}
+.gradient{background:linear-gradient(100deg,var(--hot),var(--lav) 86%);background-clip:text;color:transparent}
+.label,.mini,.tag,.stats span,.meta{font:600 11px/1.45 var(--mono);text-transform:uppercase;letter-spacing:.12em;color:var(--hot)}
+.mini,.tag,.stats span,.meta{color:var(--muted);font-size:10px;letter-spacing:.09em}
+.orange{color:var(--hot)}
+.good{color:var(--green)}
+header{position:sticky;top:0;z-index:20;background:var(--bar);backdrop-filter:blur(18px);border-bottom:1px solid var(--thin)}
+.bar{min-height:74px}
+.brand{gap:12px;flex:none}
+.brand svg{width:52px}
+.brand strong{font-size:15px;letter-spacing:-.04em}
+.brand small{display:block;letter-spacing:.23em;font:600 8px var(--mono);letter-spacing:.21em;color:var(--muted);margin-top:4px}
+.links{gap:clamp(16px,1.9vw,34px);margin-left:auto;padding:0 16px;color:var(--muted);font-size:13px;font-weight:700}
+.btn,.square,.flags span,.chip{background:linear-gradient(155deg,#ffffff09,transparent),var(--card2);box-shadow:inset 0 1px 1px #ffffff55,0 5px 15px #0001;border:1px solid var(--thin);border-radius:100px;color:var(--ink);font-weight:750;font-size:14px;line-height:1.2;justify-content:center;gap:9px;padding:15px 21px}
+.btn:hover,.square:hover,.chip:hover{transform:translateY(-2px);color:var(--ink)}
+.primary,.primary:hover{background:linear-gradient(#ffc595,#ff944a 57%,#f57625);color:#211009;box-shadow:0 8px 24px #ff812540,inset 0 1px 1px #ffffffaa}
+.square,.bar .btn{padding:12px 15px;min-height:42px;font-size:13px}
+.square,.bar .secondary{border-radius:13px}
+.square{width:43px;padding:0;font-size:20px;display:grid;place-items:center}
+.quick{gap:8px}
+#menu{display:none}
+.icon{width:18px;height:18px;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linejoin:round;stroke-linecap:round;vertical-align:middle;flex:none}
+.hero{background:radial-gradient(ellipse at 85% 36%,#6550cf18,transparent 50%),radial-gradient(ellipse at 9% 95%,#4134ad14,transparent 35%)}
+.heroGrid{display:grid;grid-template-columns:minmax(0,1fr) 38%;gap:5%;padding:34px 0 38px;align-items:center}
+.flags{gap:6px}
+.flags span{display:flex;align-items:center;gap:6px;font:700 11px var(--mono);padding:8px 10px;background:#9791ce18}
+.flag{display:inline-block;vertical-align:middle;width:28px;height:16px;border-radius:2px;flex:none}
+.badge{gap:10px;color:var(--lav)}
+.badge:before,.line:before,.check:before{content:"";display:inline-block;height:6px;width:6px;flex:none;border-radius:50%;background:var(--green);box-shadow:0 0 10px #3bf7be66}
+.lead{font-size:clamp(16px,1.44vw,20px);line-height:1.7;max-width:32em}
+.hero .buttons{margin:32px 0}
+.stats{gap:clamp(14px,2.7vw,42px);border-top:1px solid var(--thin);padding-top:22px}
+.stats b{font:600 27px var(--display);color:var(--hot);letter-spacing:-.05em;margin-right:7px}
+.console{border-radius:28px;overflow:hidden;background:linear-gradient(145deg,#a59ae633,transparent 58%),var(--card2);border:1px solid #c1bbff44;box-shadow:inset 0 2px 1px #fff7,inset 0 0 18px #cbc1ff24,0 18px 55px #03031225}
+.consoleTop{padding:14px 16px;border-bottom:1px solid var(--thin)}
+.consoleTop i{font-size:12px;letter-spacing:.14em;margin-right:7px}
+.tabs{border-bottom:1px solid var(--thin)}
+.tabs button{height:68px;flex:1;min-width:0;display:flex;align-items:center;justify-content:center;border-right:1px solid var(--thin);border-bottom:2px solid transparent;padding:5px}
+.tabs svg{width:100%;height:36px;max-width:90px;overflow:visible;fill:currentColor}
+.tabs button:hover,.tabs [aria-pressed=true]{border-bottom-color:var(--hot);background:#fc976816}
+.dashbody{padding:15px}
+.metrics,.fields,.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}
+.tile,.chart,.inset,.line,.chip{background:linear-gradient(155deg,#ffffff12,#9694ca09);box-shadow:inset 0 1px 1px #ffffff57,0 3px 12px #0001;border-radius:16px;padding:10px 13px}
+.value{font-size:clamp(19px,1.7vw,26px);display:block;margin:2px 0 4px}
+.tile small,.note{font:600 10px var(--mono);color:var(--green);display:block}
+.chart{margin:11px 0 12px;padding:12px 13px 6px}
+.chart>svg{width:100%;display:block;height:91px;overflow:visible;margin-top:8px}
+.chart strong{color:var(--hot);font-size:19px}
+.line{display:flex;align-items:center;gap:8px;margin-top:5px;padding:3px 9px;font-size:12px;line-height:1.55;color:var(--muted);border-radius:6px;box-shadow:none}
+.line b{margin-left:auto;color:var(--ink)}
+figcaption,.caption{font-size:12px;color:var(--muted);margin-top:14px}
+figcaption{text-align:center}
+figcaption a,.caption a,.textlink{color:var(--lav);text-decoration:underline;text-underline-offset:3px}
+.rail{overflow:hidden;border-block:1px solid var(--thin);background:var(--deep);padding:14px 0}
+.ticker{width:max-content;animation:roll 46s linear infinite}
+.ticker:hover,.paused .ticker{animation-play-state:paused}
+@keyframes roll{to{transform:translateX(-50%)}}
+.group{gap:30px;padding-right:30px}
+.group span{font-size:13px;color:var(--muted);white-space:nowrap}
+.group b{color:var(--ink);margin-inline:9px}
+.group .flag{width:22px;height:13px}
+section.block{padding:clamp(62px,6vw,94px) 0;border-bottom:1px solid var(--thin)}
+.tint{background:linear-gradient(120deg,#5641c70a,transparent),var(--deep)}
+.grid,.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:36px}
+.four{grid-template-columns:repeat(4,minmax(0,1fr))}
+.panel,.card,dialog{position:relative;border-radius:24px;border:1px solid var(--thin);padding:21px;background:linear-gradient(155deg,#7662e22b,transparent 65%),var(--card);box-shadow:inset 0 1px 1px #ffffff26,0 10px 22px #06051912;min-width:0}
+.panel p,.detail,li,dialog p{font-size:14px}
+.inset{background:var(--bg);box-shadow:inset 0 1px 5px #0003;margin:15px 0;padding:12px}
+.inset .line{font-size:12px;padding:7px 9px;background:var(--card2);border-radius:9px}
+.inset .line:before{display:none}
+.one .line:last-child b{color:var(--green)}
+.stack{display:flex;flex-direction:column}
+.stack .btn{margin-top:auto}
+.stack p{padding-bottom:20px}
+.stack:first-child{border-top:2px solid var(--hot)}
+.tag{background:var(--card2);padding:4px 10px;border-radius:15px;color:var(--lav)}
+.platforms{margin:32px 0 16px;gap:8px}
+.chip{padding:10px 16px;font-size:13px;background:var(--card)}
+.chip[aria-pressed=true]{color:var(--bg);background:var(--ink)}
+.two{gap:26px;align-items:start}
+.check{display:flex;align-items:baseline;gap:12px;padding:9px 0;border-bottom:1px solid var(--thin)}
+.check:before{background:var(--hot)}
+.shelf{margin-top:30px;overflow:hidden}
+.shelf .group{padding:16px 12px 2px 0;gap:12px}
+.product{border-radius:14px;background:var(--card2);padding:14px 20px;font-size:14px;min-width:190px}
+.product span{display:block;color:var(--muted);font-size:12px;margin-top:5px}
+.product strong{color:var(--hot);margin-left:10px}
+.process{display:grid;grid-template-columns:repeat(6,1fr);gap:8px;margin-top:30px}
+.process button{text-align:left;padding:18px 12px;border-radius:14px;background:var(--card);border:1px solid var(--thin)}
+.process button[aria-pressed=true]{border-color:var(--hot);background:var(--card2)}
+.process strong{display:block;font-size:17px;margin-top:6px}
+.large{font-size:clamp(25px,2.6vw,39px)}
+.bigsum{padding-top:36px;margin-top:35px;border-top:1px solid var(--thin)}
+.sales .large{margin:16px 0 6px}
+.compare{margin:18px 0}
+.compare div{display:grid;grid-template-columns:55px auto 78px;gap:6px;font-size:12px;align-items:center;margin:12px 0}
+.compare b{text-align:right}
+.compare span{height:10px;background:var(--thin);border-radius:8px}
+.compare i{display:block;height:100%;background:linear-gradient(90deg,#7261ee,#b7abff);border-radius:8px}
+.compare div:nth-child(3) i{background:linear-gradient(90deg,#f37c29,#ffbb84)}
+.fields{gap:12px;margin-top:15px}
+label{font-weight:600;font-size:13px;color:var(--muted)}
+input,select{width:100%;min-width:0;padding:10px 11px;border:1px solid var(--thin);border-radius:10px;background:var(--bg);color:var(--ink);font-size:16px;display:block;margin-top:6px}
+select{width:auto;max-width:100%}
+.calc{margin-top:32px;align-items:stretch}
+.calc .line,.bio .line{margin-top:10px;padding:10px 12px;font-size:14px}
+.calc .large{margin:12px 0}
+.calc .btn{margin-top:20px}
+.meter{height:12px;border-radius:12px;overflow:hidden;margin:23px 0;background:var(--thin)}
+.meter i{display:block;background:var(--green);height:100%;transition:width .25s}
 
-  <style>
-    * {
-      margin: 0;
-      padding: 0;
-      box-sizing: border-box;
-    }
-
-    body {
-      font-family: Arial, sans-serif;
-      overflow-x: hidden;
-    }
-
-    /* 🔹 Intro Screen Overlay */
-    .intro-overlay {
-      position: fixed;
-      top: 0; left: 0;
-      width: 100vw;
-      height: 100vh;
-      background: #000;
-      display: flex;
-      justify-content: center;
-      align-items: center;
-      z-index: 9999;
-    }
-
-    .intro-overlay .seo-text {
-      font-size: 60px;
-      font-weight: bold;
-      color: #00ff00;
-      animation: rotate 3s linear infinite, glow 1s ease-in-out infinite alternate;
-    }
-
-    @keyframes rotate {
-      from { transform: rotate(0deg); }
-      to { transform: rotate(360deg); }
-    }
-
-    @keyframes glow {
-      0% { text-shadow: 0 0 5px #00ff00; }
-      100% { text-shadow: 0 0 20px #00ff00; }
-    }
-
-    /* 🔹 Main Content (Hidden Only Initially) */
-    .main-content {
-      visibility: hidden;
-    }
-  </style>
+.card{text-align:left;display:flex;flex-direction:column;gap:15px;padding:13px 13px 22px;align-items:stretch}
+.card:hover{transform:translateY(-4px)}
+.visual svg{display:block;width:100%;border-radius:14px}
+.card strong{justify-content:space-between;gap:8px;font-size:19px;margin:0 5px}
+.meta{padding:0 5px}
+dialog{margin:auto;color:var(--ink);width:min(92%,600px);max-height:86dvh;padding:clamp(20px,4vw,42px)}
+dialog::backdrop{background:#040314c9;backdrop-filter:blur(6px)}
+body:has(dialog[open]){overflow:hidden}
+dialog .row{display:flex;align-items:center;justify-content:space-between}
+.close{width:38px;height:38px;border-radius:50%;background:var(--card2);font-size:24px}
+dialog h2{font-size:clamp(27px,3vw,40px)}
+dialog ul{padding-left:18px;margin:16px 0}
+dialog .btn{margin-top:20px}
+.bio{align-items:center;grid-template-columns:40% 1fr;gap:6%}
+.photo{background:radial-gradient(ellipse at 50% 70%,#6058d2,#211948 73%);overflow:hidden;padding:0}
+.photo img{width:100%;height:auto;display:block}
+.bio p{margin-bottom:20px}
+.markets{display:grid;grid-template-columns:repeat(5,1fr);margin-top:32px;gap:12px}
+.markets strong{display:block;font-size:24px;margin-top:12px}
+.markets .flag{margin-right:8px}
+.markets .panel{padding:17px;font-size:14px}
+.faq{grid-template-columns:37% minmax(0,1fr);gap:5%}
+.faq .platforms{margin-top:0}
+details{border-bottom:1px solid var(--thin)}
+summary{list-style:none;cursor:pointer;display:flex;gap:10px;justify-content:space-between;padding:20px 0;font-weight:700}
+summary::-webkit-details-marker{display:none}
+summary:after{content:'+';color:var(--hot)}
+details[open] summary:after{content:'−'}
+details p{font-size:15px;margin-bottom:22px}
+.contact{background:radial-gradient(ellipse at 10% 20%,#6444de22,transparent 60%)}
+.contacts a{display:block;font-size:clamp(14px,1.4vw,19px);font-weight:700;overflow-wrap:anywhere}
+.contacts .flex{margin-top:15px;padding-top:14px;border-top:1px solid var(--thin)}
+.contacts .flex div{min-width:0}
+.actions{margin-top:25px}
+footer{background:var(--deep);padding:64px 0 25px}
+.foot{display:grid;grid-template-columns:2fr 1fr 1fr 1.6fr;gap:25px;padding-bottom:48px;border-bottom:1px solid var(--thin)}
+.foot>div>a{display:block;font-size:14px;margin:9px 0;overflow-wrap:anywhere}
+.foot .mini{color:var(--lav)}
+.outline{text-align:center;font:700 min(10.1vw,144px)/1 var(--display);letter-spacing:-.066em;-webkit-text-stroke:1px var(--muted);opacity:.66;color:transparent;white-space:nowrap;margin:35px 0}
+.float{position:fixed;z-index:12;bottom:20px;right:20px;border-radius:50%;background:#19c966;box-shadow:0 6px 30px #08b46948;width:54px;height:54px;display:grid;place-items:center}
+.float svg{width:28px;height:28px;fill:white}
+.skip{position:fixed;top:-80px;left:20px;z-index:30;background:var(--card);padding:12px}
+.skip:focus{top:10px}
+@media(max-width:1120px){
+.heroGrid{grid-template-columns:minmax(0,1fr) 42%;gap:3%}
+.label{font-size:10px}
+.flags span{padding:6px 7px}
+.flag{width:22px;height:14px}
+.stats{gap:17px}
+.stats b{display:block}
+.four{grid-template-columns:repeat(2,1fr)}
+.links{gap:14px;padding:0 5px}
+.bar .btn{padding:12px}
+}
+@media(max-width:960px){
+#menu{display:grid}
+.links{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;align-items:stretch;gap:0;padding:15px 5%;background:var(--bg);border-bottom:1px solid var(--thin)}
+.links.open{display:flex}
+.links a{padding:12px}
+.heroGrid{grid-template-columns:1fr;gap:36px;padding:64px 0 40px;width:min(91%,700px)}
+h1{font-size:clamp(36px,7.4vw,58px)}
+.lead{max-width:100%}
+.stats b{display:inline}
+.hero figure{max-width:560px;width:100%;justify-self:center}
+.grid:not(.four),.cards,.two:not(.bio){grid-template-columns:1fr;gap:18px}
+.grid:not(.four),.cards{max-width:650px;margin-inline:auto}
+.faq .platforms{margin-top:18px}
+.process,.markets{grid-template-columns:repeat(3,1fr)}
+.foot{grid-template-columns:1fr 1fr}
+.bio{gap:4%}
+}
+@media(max-width:620px){
+.wrap{width:90%}
+.bar{min-height:66px}
+.bar .secondary{display:none}
+.brand{gap:6px}
+.brand svg{width:36px}
+.brand strong{font-size:12px}
+.brand small{font-size:6px}
+.bar .btn{font-size:11px;padding:11px;min-height:37px}
+.square{width:34px;min-height:36px;font-size:17px}
+.quick{gap:4px}
+.heroGrid{padding-top:36px}
+.pre{flex-wrap:wrap;gap:14px}
+.hero .buttons{margin:24px 0}
+.buttons{gap:8px}
+.buttons .btn{font-size:13px;padding:14px 16px}
+.stats{padding-top:14px;justify-content:space-between;gap:9px}
+.stats b{display:block;font-size:24px}
+.stats span{font-size:9px}
+.tabs button{height:55px}
+.dashbody{padding:10px}
+.tile{padding:10px}
+.consoleTop{padding:13px}
+.mini,.tag{font-size:9px}
+.line{font-size:11px}
+.grid.four,.bio{grid-template-columns:1fr;gap:18px}
+.bio .photo{max-width:390px;width:100%;margin:auto}
+.flex.bigsum{flex-direction:column;align-items:start}
+.process,.markets{grid-template-columns:repeat(2,1fr)}
+.markets .panel{padding:13px}
+.panel{padding:16px}
+.panel.photo{padding:0}
+.foot{grid-template-columns:repeat(2,minmax(0,1fr))}
+.foot>:first-child,.foot>:last-child{grid-column:1/-1}
+.float{width:46px;height:46px;bottom:12px;right:12px}
+.bottom{flex-wrap:wrap;padding-right:38px}
+.calc .line{font-size:13px}
+}
+@media(max-width:390px){.bar .btn{display:none}.buttons .btn{padding:13px;font-size:12px}h1{font-size:9vw}.fields{grid-template-columns:1fr}.stats span{letter-spacing:0}.mini{letter-spacing:.04em}.tabs button{padding:3px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}.rail,.shelf{overflow-x:auto}}
+</style>
 </head>
-<body>
+<body id="home-section">
+<a class="skip" href="#main">Skip to content</a>
+<svg width="0" height="0" aria-hidden="true" style="position:absolute"><defs>
+<symbol id="arrow" viewBox="0 0 24 24"><path d="M5 19 19 5M5 5h14v14"/></symbol>
+<symbol id="UK" viewBox="0 0 30 16"><path fill="#183c8e" d="M0 0h30v16H0z"/><path stroke="white" stroke-width="4" d="M0 0l30 16M0 16 30 0"/><path stroke="#cf1531" stroke-width="1.5" d="M0 0l30 16M0 16 30 0"/><path stroke="white" stroke-width="6" d="M15 0v16M0 8h30"/><path stroke="#cf1531" stroke-width="3.5" d="M15 0v16M0 8h30"/></symbol>
+<symbol id="USA" viewBox="0 0 30 16"><path fill="#fff" d="M0 0h30v16H0z"/><path stroke="#d52643" stroke-width="1.25" d="M0 .6h30M0 3h30M0 5.5h30M0 8h30M0 10.5h30M0 13h30M0 15.4h30"/><path fill="#1c387f" d="M0 0h13v9H0z"/><path stroke="#fff" stroke-dasharray="1 1" d="M1 1.5h11M1 3.5h11M1 5.5h11M1 7.5h11"/></symbol>
+<symbol id="DE" viewBox="0 0 30 16"><path fill="#111" d="M0 0h30v16H0z"/><path fill="#e21b28" d="M0 5.33h30V11H0z"/><path fill="#ffca13" d="M0 10.67h30V16H0z"/></symbol>
+<symbol id="AU" viewBox="0 0 30 16"><path fill="#153688" d="M0 0h30v16H0z"/><use href="#UK" width="14" height="8"/><g fill="white"><circle cx="7" cy="12" r="1.5"/><circle cx="21" cy="3" r="1"/><circle cx="18" cy="8" r="1"/><circle cx="26" cy="6" r="1"/><circle cx="22" cy="13" r="1"/></g></symbol>
+<symbol id="PK" viewBox="0 0 30 16"><path fill="white" d="M0 0h30v16H0z"/><path fill="#086434" d="M7 0h23v16H7z"/><circle fill="white" cx="18" cy="8" r="5"/><circle fill="#086434" cx="20" cy="6.5" r="4.6"/><path fill="#fff" d="m21 4 1 1 1.5-.4-.8 1.4.8 1.6-1.5-.7-1.3.8.2-1.6-1-1z"/></symbol>
+</defs></svg>
+<header><div class="wrap flex bar"><a class="brand" href="#home-section" aria-label="Awais Hameed home"><svg viewBox="0 0 54 48" aria-hidden="true"><rect width="54" height="48" rx="13" fill="#09091f"/><path d="M6 33C4 7 41 0 48 26" stroke="#238dff" stroke-width="2" fill="none"/><path d="m9 33 12-19h4l11 19h-6l-7-12-7 12z" fill="#32a2ff"/><path fill="none" stroke="#faf8ff" stroke-width="4" d="M29 16v17m1-9h11m0-8v17"/><path d="M16 36h20" stroke="#ff9042" stroke-width="2"/></svg><strong>AWAIS HAMEED<small>E-COMMERCE SPECIALIST</small></strong></a>
+<nav id="nav" class="links" aria-label="Main"><a href="#partnership">How it works</a><a href="#services">Services</a><a href="#work">My work</a><a href="#about-section">About</a><a href="#reinstatement">Reinstatement</a></nav>
+<div class="quick"><button id="theme" class="square" aria-label="Toggle light and dark theme">☼</button><a href="#profit" class="btn secondary">▥ &nbsp; Profit calculator</a><a href="#contact-section" class="btn primary">Store review</a><button id="menu" class="square" aria-expanded="false" aria-controls="nav" aria-label="Toggle navigation">☰</button></div>
+</div></header>
+<main id="main">
+<section class="hero"><div class="wrap heroGrid">
+<div><div class="flex pre"><span class="badge label">Store operations</span><div class="flags"><span><svg class="flag" aria-hidden="true"><use href="#UK"/></svg>UK</span><span><svg class="flag" aria-hidden="true"><use href="#USA"/></svg>USA</span><span><svg class="flag" aria-hidden="true"><use href="#AU"/></svg>AU</span><span><svg class="flag" aria-hidden="true"><use href="#DE"/></svg>DE</span></div></div>
+<h1>I run your store.<br><span class="gradient">You track the profit.</span></h1>
+<p class="lead">I help sellers source products, manage listings and handle orders across Amazon, eBay, Walmart, Etsy and Shopify. See what each sale earns after costs.</p>
+<div class="buttons"><a class="btn primary" href="https://wa.me/923236558046?text=Hi%20Awais%2C%20I%27d%20like%20to%20discuss%20my%20store." target="_blank" rel="noopener">Share your store</a><a class="btn" href="#results">See the numbers</a></div>
+<div class="stats"><span><b>5</b>Sales channels</span><span><b>3</b>Service options</span><span><b>1</b>Point of contact</span></div></div>
+<figure id="dashboard">
+<div class="console"><div class="flex mini consoleTop"><span><i><span class="orange">●</span> ○ ○</i> Operations / dashboard</span><span class="good">● Demo</span></div>
+<div class="tabs" role="group" aria-label="Marketplace dashboard"><button aria-label="eBay dashboard" aria-pressed="true" data-channel="1"><svg style="color:#f95c48" viewBox="0 0 148 62" aria-hidden="true"><text x="0" y="46" font-family="Arial,sans-serif" font-size="64" letter-spacing="-5" textLength="142" lengthAdjust="spacingAndGlyphs"><tspan fill="#ff4949">e</tspan><tspan fill="#348cff">b</tspan><tspan fill="#ffbf23">a</tspan><tspan fill="#95c450">y</tspan></text></svg></button><button aria-label="Amazon dashboard" aria-pressed="false" data-channel="0"><svg style="color:var(--ink)" viewBox="0 0 156 58" aria-hidden="true">
+<text x="1" y="35" font-family="Arial,sans-serif" font-weight="bold" font-size="46" letter-spacing="-3" textLength="151" lengthAdjust="spacingAndGlyphs">amazon</text><path fill="#ff9d26" d="M17 39q46 23 100 3c3-1 4 1 1 3-30 19-78 15-102-4q-2-3 1-2m89 2q8-5 19-2 1 8-7 14l3-10q0-2-15-2"/></svg></button><button aria-label="Etsy dashboard" aria-pressed="false" data-channel="3"><svg style="color:#ff8136" viewBox="0 0 140 62" aria-hidden="true"><text x="14" y="47" font-family="Georgia,serif" font-size="61" letter-spacing="-3">Etsy</text></svg></button><button aria-label="Walmart dashboard" aria-pressed="false" data-channel="2"><svg style="color:var(--ink)" viewBox="0 0 213 60" aria-hidden="true"><text y="45" font-family="Arial,sans-serif" font-size="44" letter-spacing="-2.5" font-weight="bold" textLength="151" lengthAdjust="spacingAndGlyphs">Walmart</text><g fill="#fdb51c" transform="translate(183 30)"><path id="ray" d="M-3-12 -4-25Q0-29 4-25L3-12Q0-9-3-12"/><use href="#ray" transform="rotate(60)"/><use href="#ray" transform="rotate(120)"/><use href="#ray" transform="rotate(180)"/><use href="#ray" transform="rotate(240)"/><use href="#ray" transform="rotate(300)"/></g></svg></button><button aria-label="Shopify dashboard" aria-pressed="false" data-channel="4"><svg style="color:#9ac746" viewBox="0 0 195 60" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2.4" d="M12 19C13-3 30-4 30 14M19 17C20 1 34-2 35 12"/><path fill-rule="evenodd" d="M6 18 35 9l4 4 5 1 6 44L1 51Z M27 20c-18-3-20 14-12 17 7 4 2 8-5 3l-1 5c12 10 22-5 11-12-7-5 1-8 5-6Z"/><text fill="var(--ink)" x="56" y="45" font-family="Arial,sans-serif" font-weight="bold" font-style="italic" font-size="43" letter-spacing="-2" textLength="135" lengthAdjust="spacingAndGlyphs">shopify</text></svg></button></div>
+<div class="dashbody"><div id="metrics" class="metrics" aria-live="polite"></div>
+<div class="chart"><div class="flex"><span class="mini" id="plotTitle"></span><strong id="amount"></strong></div>
+<svg viewBox="0 0 400 90" preserveAspectRatio="none" aria-label="Illustrative trend" role="img">
+<defs><linearGradient id="fade" x1="0" x2="0" y2="1"><stop stop-color="#ff792e" stop-opacity=".4"/><stop offset="1" stop-color="#ff792e" stop-opacity="0"/></linearGradient></defs>
+<path d="M0 15H400M0 45H400M0 75H400" stroke="var(--thin)" fill="none"/>
+<path id="shade" fill="url(#fade)"/><path id="trend" stroke="#ff883a" stroke-width="2.5" fill="none"/><circle id="point" r="4" fill="#ff993c" cx="399" cy="7"/></svg></div>
+<div id="feed"></div></div></div>
+<figcaption id="dashSource"></figcaption></figure>
+</div></section>
+<div class="rail" aria-label="Illustrative activity"><div class="ticker"><div class="group"><span><svg class="flag" aria-hidden="true"><use href="#UK"/></svg><b>Manchester</b>Order packed</span><span><svg class="flag" aria-hidden="true"><use href="#USA"/></svg><b>Austin</b>Delivery confirmed</span><span><svg class="flag" aria-hidden="true"><use href="#DE"/></svg><b>Hamburg</b>Tracking added</span><span><svg class="flag" aria-hidden="true"><use href="#AU"/></svg><b>Brisbane</b>Order shipped</span><span><svg class="flag" aria-hidden="true"><use href="#UK"/></svg><b>Leeds</b>Buyer reply sent</span><span><svg class="flag" aria-hidden="true"><use href="#USA"/></svg><b>Portland</b>Stock updated</span></div><div class="group" aria-hidden="true"><span><svg class="flag" aria-hidden="true"><use href="#UK"/></svg><b>Manchester</b>Order packed</span><span><svg class="flag" aria-hidden="true"><use href="#USA"/></svg><b>Austin</b>Delivery confirmed</span><span><svg class="flag" aria-hidden="true"><use href="#DE"/></svg><b>Hamburg</b>Tracking added</span><span><svg class="flag" aria-hidden="true"><use href="#AU"/></svg><b>Brisbane</b>Order shipped</span><span><svg class="flag" aria-hidden="true"><use href="#UK"/></svg><b>Leeds</b>Buyer reply sent</span><span><svg class="flag" aria-hidden="true"><use href="#USA"/></svg><b>Portland</b>Stock updated</span></div></div></div>
+<section class="block" id="partnership"><div class="wrap"><div class="label">How the partnership works</div>
+<h2>Your account stays yours.<br><em>I handle the daily work.</em></h2>
+<p>Start with one product or hand over day-to-day operations. We agree on access, responsibilities and how to measure profit before work begins.</p>
+<div class="grid four one">
+<article class="panel"><div class="flex mini"><span>Account access</span><span class="orange">01</span></div><div class="inset"><div class="line">Store owner<b>You</b></div><div class="line">Staff permissions<b>Limited</b></div><div class="line">Access<b>Revocable</b></div></div><h3>You stay in control</h3><p>Invite me with the permissions needed for our agreed tasks. You can remove access at any time.</p></article><article class="panel"><div class="flex mini"><span>Daily tasks</span><span class="orange">02</span></div><div class="inset"><div class="line">New orders<b>14</b></div><div class="line">Buyer replies<b>9</b></div><div class="line">Listings added<b>6</b></div></div><h3>Orders and customers</h3><p>I keep stock and listings up to date, follow orders through dispatch and respond to buyers.</p></article><article class="panel"><div class="flex mini"><span>Reporting</span><span class="orange">03</span></div><div class="inset"><div class="line">Orders<b>312</b></div><div class="line">Net profit<b>£2,840</b></div><div class="line">Profit per order<b>£9.10</b></div></div><h3>A clear cost breakdown</h3><p>I compare sales with order costs so you can see where the margin goes. These figures illustrate a sample report.</p></article><article class="panel"><div class="flex mini"><span>Moon lamp</span><span class="orange">04</span></div><div class="inset"><div class="line">Selling price<b>£14.99</b></div><div class="line">Stock & post<b>−£6.20</b></div><div class="line">Platform fees<b>−£2.25</b></div><div class="line">Profit<b>£6.54</b></div></div><h3>Profit per order</h3><p>A £14.99 sale leaves £6.54 after the costs shown. Use the calculator below to test a different price or profit split.</p></article>
+</div>
+<p class="caption">Illustrations from <a href="https://chawais.com/" target="_blank" rel="noopener">Ch Awais’s public examples ↗</a>. These figures belong to the reference site and do not represent my clients’ results.</p>
+<div class="shelf"><div class="flex"><span class="label">Sample listings</span><button class="chip" id="pause">Pause motion</button></div>
+<div class="ticker"><div class="group"><div class="product">Moon lamp<span>eBay<strong>£14.99</strong></span></div><div class="product">USB-C cable<span>Amazon<strong>£5.49</strong></span></div><div class="product">Corner floor lamp<span>Shopify<strong>$54.00</strong></span></div><div class="product">Custom necklace<span>Etsy<strong>$29.00</strong></span></div><div class="product">Tablet stylus<span>Walmart<strong>$15.99</strong></span></div><div class="product">Egg poacher<span>eBay<strong>£6.99</strong></span></div><div class="product">Wireless mouse<span>Amazon<strong>£6.99</strong></span></div><div class="product">Personalised mug<span>Etsy<strong>£14.50</strong></span></div></div><div class="group" aria-hidden="true"><div class="product">Moon lamp<span>eBay<strong>£14.99</strong></span></div><div class="product">USB-C cable<span>Amazon<strong>£5.49</strong></span></div><div class="product">Corner floor lamp<span>Shopify<strong>$54.00</strong></span></div><div class="product">Custom necklace<span>Etsy<strong>$29.00</strong></span></div><div class="product">Tablet stylus<span>Walmart<strong>$15.99</strong></span></div><div class="product">Egg poacher<span>eBay<strong>£6.99</strong></span></div><div class="product">Wireless mouse<span>Amazon<strong>£6.99</strong></span></div><div class="product">Personalised mug<span>Etsy<strong>£14.50</strong></span></div></div></div></div></div></section>
+<section class="block tint" id="services"><div class="wrap"><div class="label">Ways to work together</div>
+<h2>Launch a store, grow it<br><em>or resolve an issue.</em></h2>
+<p>We can discuss a share of net profit for ongoing management or agree on a fixed price for a specific project.</p>
+<div class="grid">
+<article class="panel stack" id="management"><div class="flex mini">01 / Service <span class="tag">Ongoing support</span></div><div class="inset"><div class="line">Supplier research<b class="good">✓</b></div><div class="line">Stock and orders<b class="good">✓</b></div><div class="line">Monthly cost review<b class="good">✓</b></div></div><h3>Store management</h3><strong class="orange">Profit share</strong><p style="margin-top:12px">Source products, prepare listings and handle customer questions. Agree on eligible costs and the split in writing.</p><a class="btn primary" href="https://wa.me/923236558046?text=Hi%20Awais%2C%20I%20would%20like%20to%20discuss%20store%20management." target="_blank" rel="noopener">Discuss management ↗</a></article><article class="panel stack" id="setup"><div class="flex mini">02 / Service <span class="tag">New stores</span></div><div class="inset"><div class="line">Store branding<b class="good">✓</b></div><div class="line">Delivery and returns<b class="good">✓</b></div><div class="line">First listings<b class="good">✓</b></div></div><h3>Account setup</h3><strong class="orange">Fixed quote</strong><p style="margin-top:12px">Build a new storefront or prepare a catalogue for another marketplace. You complete identity and payment verification.</p><a class="btn " href="https://wa.me/923236558046?text=Hi%20Awais%2C%20I%20would%20like%20to%20discuss%20account%20setup." target="_blank" rel="noopener">Plan a launch ↗</a></article><article class="panel stack" id="reinstatement"><div class="flex mini">03 / Service <span class="tag">Account issues</span></div><div class="inset"><div class="line">Review the notice<b class="good">✓</b></div><div class="line">Collect supporting records<b class="good">✓</b></div><div class="line">Address the cause<b class="good">✓</b></div></div><h3>Reinstatement support</h3><strong class="orange">Case review</strong><p style="margin-top:12px">Review the platform notice, organise genuine invoices and draft a response. The marketplace makes the final decision.</p><a class="btn " href="https://wa.me/923236558046?text=Hi%20Awais%2C%20I%20would%20like%20to%20discuss%20reinstatement%20support." target="_blank" rel="noopener">Discuss a case ↗</a></article>
+</div>
+<div class="platforms" role="group" aria-label="Services by platform"><button class="chip" data-platform="0" aria-pressed="true">Amazon</button><button class="chip" data-platform="1" aria-pressed="false">eBay</button><button class="chip" data-platform="2" aria-pressed="false">Walmart</button><button class="chip" data-platform="3" aria-pressed="false">Etsy</button><button class="chip" data-platform="4" aria-pressed="false">Shopify</button></div>
+<div class="panel" aria-live="polite">
+<div id="amazon" class="platform" ><div class="two"><div><div class="label">Amazon</div><h3>Amazon FBA wholesale</h3><p>I focus on UK wholesale and Fulfilment by Amazon (FBA). Before you order stock, I check how a product sells, who else offers it and whether the numbers work.</p></div><div><div class="check">Product shortlists with Keepa price and sales rank history</div><div class="check">Supplier research and trade account enquiries</div><div class="check">Margin estimates, FBA shipment plans and restock checks</div></div></div><div class="actions"><a class="btn" href="mailto:connect@awaishameedllc.online?subject=Amazon%20project%20enquiry">Discuss Amazon <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a></div></div><div id="ebay" class="platform" hidden><div class="two"><div><div class="label">eBay</div><h3>eBay seller support</h3><p>I turn a stock list into listings that help buyers choose the right item, then keep quantities and prices up to date.</p></div><div><div class="check">Sold-item comparisons and pricing recommendations</div><div class="check">Listing titles, item specifics and condition notes</div><div class="check">Inventory updates, order tracking and return support</div></div></div><div class="actions"><a class="btn" href="mailto:connect@awaishameedllc.online?subject=eBay%20project%20enquiry">Discuss eBay <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a></div></div><div id="walmart" class="platform" hidden><div class="two"><div><div class="label">Walmart</div><h3>Walmart Marketplace operations</h3><p>I prepare product data for Walmart Marketplace and investigate items that fail to publish or go out of stock unexpectedly.</p></div><div><div class="check">Catalogue checks for missing attributes and identifiers</div><div class="check">Variant grouping and bulk item setup</div><div class="check">Listing issue reports and stock reconciliation</div></div></div><div class="actions"><a class="btn" href="mailto:connect@awaishameedllc.online?subject=Walmart%20project%20enquiry">Discuss Walmart <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a></div></div><div id="etsy" class="platform" hidden><div class="two"><div><div class="label">Etsy</div><h3>Etsy shop management</h3><p>I organise your shop around what you make and how customers order it, including personalisation, sizing and processing times.</p></div><div><div class="check">Shop sections, product descriptions and photo plans</div><div class="check">Options, custom order instructions and pricing</div><div class="check">Dispatch profiles, FAQs and buyer message templates</div></div></div><div class="actions"><a class="btn" href="mailto:connect@awaishameedllc.online?subject=Etsy%20project%20enquiry">Discuss Etsy <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a></div></div><div id="shopify" class="platform" hidden><div class="two"><div><div class="label">Shopify</div><h3>Shopify storefronts</h3><p>I build and refine Shopify storefronts, from a single-product launch to a catalogue with multiple collections.</p></div><div><div class="check">Theme setup, homepage layout and mobile navigation</div><div class="check">Product pages, collections and variant setup</div><div class="check">Cart, delivery settings and checkout testing before launch</div></div></div><div class="actions"><a class="btn" href="mailto:connect@awaishameedllc.online?subject=Shopify%20project%20enquiry">Discuss Shopify <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a></div></div>
+</div>
+</div></section>
 
-  <!-- 🔹 SEO Text Intro Screen -->
-  <div class="intro-overlay">
-    <div class="seo-text">SEO</div>
-  </div>
-
-  <!-- 🔹 Main Website Content -->
-  <div class="main-content">
-    <!-- ✨ Yahan apna purana full portfolio HTML code paste karo -->
-    <h1 style="text-align: center; color: #007bff;">Awais Hameed</h1>
-    <p style="text-align: center;">Welcome to my digital marketing portfolio!</p>
-    <!-- ✅ Paste full site HTML here -->
-  </div>
-
-  <!-- 🔹 JavaScript to Remove Intro After 3s -->
-  <script>
-    setTimeout(() => {
-      document.querySelector('.intro-overlay').style.display = 'none';
-      document.querySelector('.main-content').style.visibility = 'visible';
-    }, 3000);
-  </script>
-
-</body>
-</html>
-
-<section id="skills-icons" style="text-align: center; padding: 40px;">
-  <h2 style="margin-bottom: 20px;">My Digital Skills</h2>
-  
-  <div style="display: flex; justify-content: center; flex-wrap: wrap; gap: 40px; font-size: 50px; color: #2c3e50;">
-    <div title="Google Ads">
-      <i class="fab fa-google"></i>
-      <p style="font-size: 16px;">Google Ads</p>
-    </div>
-    
-    <div title="SEO Expert">
-      <i class="fas fa-search"></i>
-      <p style="font-size: 16px;">SEO</p>
-    </div>
-    
-    <div title="Shopify Store">
-      <i class="fab fa-shopify"></i>
-      <p style="font-size: 16px;">Shopify</p>
-    </div>
-    
-    <div title="Google My Business">
-      <i class="fas fa-map-marker-alt"></i>
-      <p style="font-size: 16px;">GMB</p>
-    </div>
-    
-    <div title="WordPress Development">
-      <i class="fab fa-wordpress"></i>
-      <p style="font-size: 16px;">WordPress</p>
-    </div>
-  </div>
+<section class="block" id="process"><div class="wrap">
+<div class="label">Order workflow</div><h2>From first listing <em>to repeat orders.</em></h2>
+<div class="process" role="group" aria-label="Order workflow"><button data-step="0" aria-pressed="true"><span class="mini orange">01</span><strong>Launch</strong></button><button data-step="1" aria-pressed="false"><span class="mini orange">02</span><strong>Source</strong></button><button data-step="2" aria-pressed="false"><span class="mini orange">03</span><strong>List</strong></button><button data-step="3" aria-pressed="false"><span class="mini orange">04</span><strong>Fulfil</strong></button><button data-step="4" aria-pressed="false"><span class="mini orange">05</span><strong>Review</strong></button><button data-step="5" aria-pressed="false"><span class="mini orange">06</span><strong>Protect</strong></button></div><div class="inset"><p id="stepText" aria-live="polite">Check the account settings, delivery regions and return policies before publishing the first listing.</p></div>
+</div></section>
+<section class="block tint" id="results"><div class="wrap">
+<div class="label">Public dashboard examples</div><h2>Sales and profit <em>side by side.</em></h2>
+<p>These external examples show what a seller can track. Sales include money that still has to cover costs. The profit figure is what remains after expenses.</p>
+<div class="flex bigsum"><div><div class="label">eBay UK · External example</div><h3>Three stores over 31 days</h3></div><div><div class="large">£9,454.16</div><span class="mini">Combined sales · 30 Aug – 29 Sep 2026</span></div></div>
+<div class="grid sales"><article class="panel"><div class="flex mini">UK store 01<span class="good">↑ 189.6% vs prior 31 days</span></div><div class="large">£3,503.74</div><p>31-day sales</p><div class="compare"><div>Day<span><i style="width:0.6031483367277665%"></i></span><b>£28.43</b></div><div>7 days<span><i style="width:14.142057026476577%"></i></span><b>£666.60</b></div><div>31 days<span><i style="width:74.33256958587916%"></i></span><b>£3,503.74</b></div><div>90 days<span><i style="width:100%"></i></span><b>£4,713.60</b></div></div><a class="textlink" href="https://chawais.com/#results" target="_blank" rel="noopener">View original records ↗</a></article><article class="panel"><div class="flex mini">UK store 02<span class="good">↑ 318.9% vs prior 31 days</span></div><div class="large">£3,017.94</div><p>31-day sales</p><div class="compare"><div>Day<span><i style="width:0.3306183043774827%"></i></span><b>£12.36</b></div><div>7 days<span><i style="width:19.441747248191096%"></i></span><b>£726.82</b></div><div>31 days<span><i style="width:80.72703928098544%"></i></span><b>£3,017.94</b></div><div>90 days<span><i style="width:100%"></i></span><b>£3,738.45</b></div></div><a class="textlink" href="https://chawais.com/#results" target="_blank" rel="noopener">View original records ↗</a></article><article class="panel"><div class="flex mini">UK store 03<span class="good">↑ 98.5% vs prior 31 days</span></div><div class="large">£2,932.48</div><p>31-day sales</p><div class="compare"><div>Day<span><i style="width:0.592065697517679%"></i></span><b>£28.55</b></div><div>7 days<span><i style="width:13.551772049521992%"></i></span><b>£653.48</b></div><div>31 days<span><i style="width:60.813338586922704%"></i></span><b>£2,932.48</b></div><div>90 days<span><i style="width:100%"></i></span><b>£4,822.10</b></div></div><a class="textlink" href="https://chawais.com/#results" target="_blank" rel="noopener">View original records ↗</a></article></div>
+<p class="caption">Source · <a href="https://chawais.com/#results" target="_blank" rel="noopener">Ch Awais, eBay UK</a>. The source reports sales including postage and sales tax. The periods overlap and should not be added together.</p>
+<div class="two calc">
+<div class="panel"><div class="label">Shopify · Public demo</div><h3>Example profit dashboard</h3><div class="large good">$17,222.14</div><p>Net profit · Seven-day demo snapshot</p><div class="meter"><i style="width:37.7%"></i></div><div class="line">Net margin<b>37.7%</b></div><div class="line">Change vs prior period<b>+24.8%</b></div><p class="caption">Sample data from <a href="https://demo.goprofit.io/" target="_blank" rel="noopener">GoProfit ↗</a>. The public demo can change over time.</p></div>
+<div class="panel"><div class="label">eBay UK · External case</div><h3>When a payout is on hold</h3><p>In this published MC011 case, eBay asked the seller for purchase records. The seller supplied evidence and eBay lifted the hold.</p><div class="line">Monthly item limit<b>5,000</b></div><div class="line">Monthly sales limit<b>£36,844.63</b></div><p class="caption">Limits are separate from earnings. <a href="https://chawais.com/#results" target="_blank" rel="noopener">See the case on Ch Awais ↗</a></p></div>
+</div></div></section>
+<section id="profit" class="block"><div class="wrap"><div class="label">Interactive profit dashboard</div><h2>What do you keep <em>per order?</em></h2>
+<p>Enter your price after discounts and refunds. Use the same currency for every cost. The calculator runs in your browser.</p>
+<div class="two calc">
+<form class="panel" id="calculator">
+<div class="flex"><strong>Order details</strong><select id="currency" aria-label="Currency"><option>GBP</option><option>USD</option><option>EUR</option><option>AUD</option></select></div>
+<div class="fields"><label>Sale price<input type="number" id="num0" min="0" max="99999999" required step="0.01" value="14.99" inputmode="decimal"></label><label>Product cost<input type="number" id="num1" min="0" max="99999999" required step="0.01" value="5" inputmode="decimal"></label><label>Shipping<input type="number" id="num2" min="0" max="99999999" required step="0.01" value="1.2" inputmode="decimal"></label><label>Platform fees<input type="number" id="num3" min="0" max="99999999" required step="0.01" value="2.25" inputmode="decimal"></label><label>Ads & other costs<input type="number" id="num4" min="0" max="99999999" required step="0.01" value="0" inputmode="decimal"></label><label>Partner share (%)<input type="number" id="num5" min="0" max="100" required step="0.01" value="0" inputmode="decimal"></label></div>
+<button class="btn" type="reset">Reset example</button></form>
+<div class="panel" aria-live="polite" id="output"></div>
+</div></div></section>
+<section class="block tint" id="work"><div class="wrap"><div class="label">My work</div><h2>Projects from <em>my desk.</em></h2><p>Explore the product checks, sourcing decisions and storefront planning behind my work.</p>
+<div class="cards">
+<button type="button" class="card" aria-haspopup="dialog" aria-controls="project-0">
+<span class="visual"><svg viewBox="0 0 400 300" aria-hidden="true"><rect width="400" height="300" fill="#ff9a4b"/><g transform="translate(0 5)" stroke="#191919" stroke-width="4" stroke-linejoin="round"><path fill="#fff5e3" d="M70 88 183 31l111 54-113 58z"/><path fill="#e7b580" d="m70 88 111 55v123L70 206Z"/><path d="m181 143 113-58v119l-113 62z" fill="#cf8752"/><path fill="#191919" d="m117 64 29-14 111 54v46l-28 14v-46z"/><path d="m87 177 45 22m-45-11 31 15" stroke-width="7"/></g><g transform="rotate(-10 278 170)"><path d="m302 194 40 53" stroke="#191919" stroke-width="23" stroke-linecap="round"/><circle cx="272" cy="155" r="57" fill="#fcf5e1" stroke="#191919" stroke-width="13"/><path d="m242 174 19-21 16 10 24-28m-21 0h21v20" fill="none" stroke="#ff8036" stroke-width="8"/></g></svg></span>
+<span class="meta">Amazon UK · Wholesale</span>
+<strong>Screening an FBA product<svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></strong>
+</button>
+<dialog id="project-0" aria-labelledby="title-0">
+<div class="row"><span class="meta">Amazon UK · Wholesale</span><button type="button" class="close" aria-label="Close project">×</button></div>
+<h2 id="title-0">Screening an FBA product</h2>
+<p>A low supplier price can hide a risky buy. For my UK wholesale shortlist, I first check whether independent sellers have a realistic chance of making a sale.</p>
+<h3>My initial checks</h3>
+<ul><li>Start with a Buy Box price of £15–£80, a sales rank under 100,000 and at least three FBA sellers.</li><li>Check whether Amazon sells the item and look at 90 days of price and stock history in Keepa.</li><li>Compare the supplier quote with the selling price after fees, inbound shipping and applicable VAT. Flag any resale restrictions.</li></ul>
+<p>The shortlist shows which items need a supplier quote, which need another check and which to drop.</p>
+<a class="btn" href="#contact-section">Discuss a similar project <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a>
+</dialog>
+<button type="button" class="card" aria-haspopup="dialog" aria-controls="project-1">
+<span class="visual"><svg viewBox="0 0 400 300" aria-hidden="true"><rect width="400" height="300" fill="#ded9ce"/><g transform="rotate(-10 200 150)"><rect x="100" y="44" width="200" height="235" rx="9" fill="#171717"/><rect x="88" y="32" width="200" height="235" rx="9" fill="#fffdf5" stroke="#171717" stroke-width="3"/><rect x="145" y="20" width="86" height="26" rx="7" fill="#171717"/><text x="111" y="92" font-size="27" font-family="Arial" font-weight="bold" letter-spacing="-1">Trade terms</text><path stroke="#171717" stroke-width="5" d="M111 111h155m-155 28h17m13 0h93m-123 26h17m13 0h115m-145 26h17m13 0h60m-90 26h17m13 0h73"/></g><g transform="rotate(10 285 204)"><circle cx="285" cy="204" r="57" fill="#ff8036"/><path d="m254 204 21 21 40-45" fill="none" stroke="#fff" stroke-width="12"/></g></svg></span>
+<span class="meta">UK sourcing · Trade accounts</span>
+<strong>Checking supplier terms<svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></strong>
+</button>
+<dialog id="project-1" aria-labelledby="title-1">
+<div class="row"><span class="meta">UK sourcing · Trade accounts</span><button type="button" class="close" aria-label="Close project">×</button></div>
+<h2 id="title-1">Checking supplier terms</h2>
+<p>A pet distributor looked promising until I checked its delivery and channel requirements. I reviewed the application terms before spending time on a price list.</p>
+<h3>What changed the decision</h3>
+<ul><li>The distributor required registered business premises and ruled out residential deliveries.</li><li>The delivery address needed access for a 15-tonne vehicle.</li><li>Online applicants needed a live transactional website. Selling exclusively through third-party marketplaces did not qualify.</li></ul>
+<p>I flagged the supplier as conditional. The next step was to confirm the premises and sales channels before applying.</p>
+<a class="btn" href="#contact-section">Discuss a similar project <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a>
+</dialog>
+<button type="button" class="card" aria-haspopup="dialog" aria-controls="project-2">
+<span class="visual"><svg viewBox="0 0 400 300" aria-hidden="true"><defs><radialGradient id="light"><stop stop-color="#ffcdc1"/><stop offset=".38" stop-color="#fc5134"/><stop offset="1" stop-color="#201923"/></radialGradient></defs><rect width="400" height="300" fill="#221f25"/><rect width="400" height="300" fill="url(#light)"/><path d="M200 0v216L0 270V0" fill="#220e18" opacity=".29"/><path fill="#16141b" d="m0 270 200-54 200 54v30H0z"/><path fill="none" stroke="#0b0c12" stroke-linecap="round" stroke-width="10" d="M201 47v195l-62 23m62-23 62 23"/><path stroke="#ffeddf" stroke-linecap="round" stroke-width="5" d="M201 46v189"/><g transform="translate(269 46) rotate(8)"><rect width="88" height="118" rx="10" fill="#fffbf2"/><path d="M15 22h56M15 33h40" stroke="#171717" stroke-width="5"/><circle cx="21" cy="59" r="7" fill="#ff8036"/><circle cx="43" cy="59" r="7" fill="#5346be"/><circle cx="65" cy="59" r="7" fill="#266b44"/><rect x="12" y="81" width="64" height="24" rx="12" fill="#171717"/><path d="M38 93h12m-6-6v12" stroke="white" stroke-width="2"/></g></svg></span>
+<span class="meta">Shopify · Store concept</span>
+<strong>A corner lamp storefront<svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></strong>
+</button>
+<dialog id="project-2" aria-labelledby="title-2">
+<div class="row"><span class="meta">Shopify · Store concept</span><button type="button" class="close" aria-label="Close project">×</button></div>
+<h2 id="title-2">A corner lamp storefront</h2>
+<p>For a US store concept, I planned a mobile product page for an RGB corner lamp. I used questions from similar products to decide what buyers should see before adding it to their cart.</p>
+<h3>Product page decisions</h3>
+<ul><li>Lead with a room scene so shoppers can judge the scale and light effect. Describe it as accent lighting.</li><li>Separate app and remote control options. Confirm plug type for each variant before publishing.</li><li>Explain pairing and setup in a short FAQ. Leave out RGBIC effects until the supplier confirms support.</li></ul>
+<p>The result is a product page brief covering imagery, options and setup guidance for the store build.</p>
+<a class="btn" href="#contact-section">Discuss a similar project <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a>
+</dialog>
+</div>
+</div>
 </section>
 
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Awais Portfolio – Parallax Logo</title>
-
-  <!-- === Parallax Google‑logo effect (CSS) === -->
-  <style>
-    .parallax-logo {
-      position: fixed;
-      inset: 0;
-      z-index: -1;
-      pointer-events: none;
-      overflow: hidden;
-    }
-
-    .parallax-logo img {
-      position: absolute;
-      top: 50%;
-      left: 50%;
-      width: 500px; /* Default (PC) */
-      opacity: 1.15;
-      transform: translate(-50%, -50%);
-      transition: transform 0.12s ease-out;
-      will-change: transform;
-    }
-
-    /* === Responsive logo size for mobile === */
-    @media (max-width: 768px) {
-      .parallax-logo img {
-        width: 250px; /* smaller size for mobile */
-        opacity: 1.12; /* optional: slightly lower opacity on small screens */
-      }
-    }
-
-    @media (min-width: 769px) {
-      .parallax-logo img {
-        width: 500px; /* default desktop size */
-        opacity: 1.15;
-      }
-    }
-  </style>
-</head>
-
-<body>
-  <!-- === Your Portfolio Content Here === -->
-
-  <!-- === Google logo background === -->
-  <div class="parallax-logo">
-    <img
-      src="https://upload.wikimedia.org/wikipedia/commons/2/2f/Google_2015_logo.svg"
-      alt="Google Logo"
-    />
-  </div>
-
-  <!-- === Scroll‑based 3D effect === -->
-  <script>
-    window.addEventListener("scroll", () => {
-      const y = window.scrollY;
-      const logo = document.querySelector(".parallax-logo img");
-      logo.style.transform =
-        `translate(-50%, -50%) rotateX(${y * 0.1}deg) rotateY(${y * 0.1}deg)`;
-    });
-  </script>
+<section id="about-section" class="block"><div class="wrap two bio">
+<div class="panel photo"><img src="images/aifaceswap-a9f09e60cbb9ed7f9a755546780fb526-fotor-bg-remover-20250401142248.png" loading="lazy" alt="Awais Hameed" width="500" height="500"></div>
+<div><div class="label">Who manages your store</div><h2>Awais Hameed<br><em>Lahore, Pakistan.</em></h2>
+<p>I work in Amazon UK wholesale and help sellers set up and run online stores. My first question when I review a product is whether I would buy the stock with my own money.</p>
+<p>I check demand and seller competition in Keepa, compare supplier terms and calculate what remains after fees. For a Shopify launch, I also look at how easily a buyer can find the right product and complete checkout.</p>
+<a class="btn" style="width:fit-content" href="https://www.linkedin.com/in/awais-hameed093/" target="_blank" rel="noopener">Connect on LinkedIn ↗</a></div>
+</div></section>
+<section class="block tint" id="markets"><div class="wrap"><div class="label">Market time zones</div><h2>Plan a call <em>across time zones.</em></h2><div class="markets">
+<div class="panel"><svg class="flag" aria-hidden="true"><use href="#PK"/></svg>Lahore<strong data-zone="Asia/Karachi"></strong></div><div class="panel"><svg class="flag" aria-hidden="true"><use href="#UK"/></svg>London<strong data-zone="Europe/London"></strong></div><div class="panel"><svg class="flag" aria-hidden="true"><use href="#USA"/></svg>New York<strong data-zone="America/New_York"></strong></div><div class="panel"><svg class="flag" aria-hidden="true"><use href="#AU"/></svg>Sydney<strong data-zone="Australia/Sydney"></strong></div><div class="panel"><svg class="flag" aria-hidden="true"><use href="#DE"/></svg>Berlin<strong data-zone="Europe/Berlin"></strong></div></div></div></section>
+<section id="faq" class="block"><div class="wrap two faq"><div><div class="label">Before we start</div><h2>Common questions<span class="orange">.</span></h2><p>Have a specific order or store in mind?</p><div class="actions"><a class="btn primary" href="https://wa.me/923236558046?text=Hi%20Awais%2C%20I%27d%20like%20to%20discuss%20my%20store." target="_blank" rel="noopener">Ask on WhatsApp ↗</a></div></div>
+<div><div class="platforms" role="group" aria-label="Filter questions"><button class="chip" aria-pressed="true" data-topic="0">All 10</button><button class="chip" aria-pressed="false" data-topic="1">Profit share 3</button><button class="chip" aria-pressed="false" data-topic="2">Your account 4</button><button class="chip" aria-pressed="false" data-topic="3">Getting started 3</button></div><details data-category="1" open><summary>What counts as profit?</summary><p>Start with sales after discounts and refunds. Deduct stock, fulfilment, platform fees, advertising and any other agreed costs.</p></details><details data-category="1" ><summary>How is a profit share agreed?</summary><p>We agree on costs, a percentage and a reporting period in writing. The percentage in the calculator is adjustable and is not a quote.</p></details><details data-category="1" ><summary>Are these figures from your clients?</summary><p>The dashboards use public examples and illustrative data. The attribution under each example identifies its origin.</p></details><details data-category="2" ><summary>Which stores can you manage?</summary><p>I work with Amazon, eBay, Walmart Marketplace, Etsy and Shopify. Choose a platform under Services to see what I cover.</p></details><details data-category="2" ><summary>Do you need my password?</summary><p>No. Where available, use a staff or collaborator invitation with the permissions required for the agreed tasks.</p></details><details data-category="2" ><summary>Can you help with a suspended account?</summary><p>Start with the reason given by the marketplace. I can help identify relevant records and prepare a factual reply. Reinstatement is up to the platform.</p></details><details data-category="2" ><summary>Can you guarantee sales?</summary><p>No. Demand, competition, pricing and stock all affect results. We agree on the work and the numbers to monitor.</p></details><details data-category="3" ><summary>Can you set up a Shopify store?</summary><p>Yes. I can plan collections, create product pages, configure the theme and test the purchase flow. You control payments and the store account.</p></details><details data-category="3" ><summary>How much will a project cost?</summary><p>Send the platform, catalogue size and scope. I will propose a price or a profit-share arrangement before starting.</p></details><details data-category="3" ><summary>What should I send first?</summary><p>A public store or product link, the marketplace and a brief description of the problem are enough. Keep private documents and login details out of the first message.</p></details></div></div></section>
+<section class="block contact" id="contact-section"><div class="wrap two"><div><div class="label">Store review</div><h2>Send your store link.<br><em>Let’s talk next steps.</em></h2><p>Tell me which platform you use and what you want to improve. I’ll review the public listing and outline where I can help.</p><div class="actions"><a class="btn primary" href="https://wa.me/923236558046?text=Hi%20Awais%2C%20I%27d%20like%20to%20discuss%20my%20store." target="_blank" rel="noopener">Message on WhatsApp</a><a class="btn" href="mailto:connect@awaishameedllc.online?subject=Store%20review">Email me</a></div></div>
+<div class="panel contacts"><div class="label">Contact Awais</div>
+<div class="flex"><div><div class="mini">WhatsApp · Pakistan</div><a href="https://wa.me/923236558046?text=Hi%20Awais%2C%20I%27d%20like%20to%20discuss%20my%20store.">+92 323 6558046</a></div><button class="chip" data-copy="+92 323 6558046" aria-label="Copy WhatsApp · Pakistan">Copy</button></div><div class="flex"><div><div class="mini">Email</div><a href="mailto:connect@awaishameedllc.online">connect@awaishameedllc.online</a></div><button class="chip" data-copy="connect@awaishameedllc.online" aria-label="Copy Email">Copy</button></div>
+<p class="caption" id="copyStatus" role="status"></p></div></div></section>
+</main>
+<footer><div class="wrap"><div class="foot"><div><a class="brand" href="#home-section" aria-label="Awais Hameed home"><svg viewBox="0 0 54 48" aria-hidden="true"><rect width="54" height="48" rx="13" fill="#09091f"/><path d="M6 33C4 7 41 0 48 26" stroke="#238dff" stroke-width="2" fill="none"/><path d="m9 33 12-19h4l11 19h-6l-7-12-7 12z" fill="#32a2ff"/><path fill="none" stroke="#faf8ff" stroke-width="4" d="M29 16v17m1-9h11m0-8v17"/><path d="M16 36h20" stroke="#ff9042" stroke-width="2"/></svg><strong>AWAIS HAMEED<small>E-COMMERCE SPECIALIST</small></strong></a><h3>Store operations<br><em>and profit tracking.</em></h3></div>
+<div><span class="mini">Explore</span><a href="#partnership">How it works</a><a href="#process">Workflow</a><a href="#work">My work</a><a href="#about-section">About</a><a href="#faq">FAQ</a></div>
+<div><span class="mini">Services</span><a href="#management">Management</a><a href="#setup">Store setup</a><a href="#reinstatement">Reinstatement</a><a href="#shopify">Shopify</a></div>
+<div><span class="mini">Contact</span><a href="https://wa.me/923236558046?text=Hi%20Awais%2C%20I%27d%20like%20to%20discuss%20my%20store.">+92 323 6558046</a><a href="mailto:connect@awaishameedllc.online">connect@awaishameedllc.online</a><a class="btn" href="#profit">Profit calculator →</a></div></div>
+<div class="flex bottom caption"><span>© <span id="year">2027</span> Awais Hameed · Lahore, Pakistan</span><a href="#home-section">Back to top ↑</a></div>
+<div class="outline" aria-hidden="true">AWAIS HAMEED</div></div></footer>
+<a class="float" href="https://wa.me/923236558046?text=Hi%20Awais%2C%20I%27d%20like%20to%20discuss%20my%20store." target="_blank" rel="noopener" aria-label="Chat with Awais on WhatsApp"><svg viewBox="0 0 32 32" aria-hidden="true"><path fill-rule="evenodd" d="M3 29l1.9-7A13 13 0 1 1 10 27zm3.3-3.3 4-1.1a10.6 10.6 0 1 0-3-3.1z"/><path d="M11 9q-4 3 2 10 7 6 10 2l.3-2-4.4-2-1.7 2q-3-1-4.6-4.4l1.7-2-1.9-3.7z"/></svg></a>
+<script>
+const $=selector=>document.querySelector(selector);
+const all=selector=>[...document.querySelectorAll(selector)];
+const root=document.documentElement;
+try { root.classList.toggle('light',localStorage.getItem('ah-theme')==='light') } catch {}
+function themeIcon(){$('#theme').textContent=root.classList.contains('light')?'☾':'☼'}
+themeIcon();
+$('#theme').onclick=()=>{root.classList.toggle('light');themeIcon();try{localStorage.setItem('ah-theme',root.classList.contains('light')?'light':'dark')}catch{}};
+const menu=$('#menu'),nav=$('#nav');
+function toggle(open){menu.setAttribute('aria-expanded',open);nav.classList.toggle('open',open);menu.textContent=open?'×':'☰'}
+menu.onclick=()=>toggle(!nav.classList.contains('open'));
+document.addEventListener('click',e=>{if(!menu.contains(e.target))toggle(false)});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&nav.classList.contains('open')){toggle(false);menu.focus()}});
+const data=[
+[['Sales','£18,420','30 days'],['Orders','614','FBA'],['Costs','£14,736','All expenses'],['Net margin','20%','After costs'],'Net profit','£3,684',['UK · Coffee pods|£19.99','UK · Storage basket|£24.95','UK · Water filter|£14.99']],
+[['Sales','£41,920','+22.4%'],['Orders','1,284','30 days'],['On time','98.7%','+1.2%'],['ROI','38.2%','per £1 in'],'Net store activity','£28,750',['GB · Cordless drill set · 3 sold|£119.97','US · Pet grooming kit · 1 sold|$42.99','DE · Kitchen tap · 1 sold|€64.90']],
+[['Sales','$24,500','30 days'],['Orders','700','US store'],['Costs','$20,090','All expenses'],['Net margin','18%','After costs'],'Net profit','$4,410',['US · Tablet stylus|$15.99','US · Desk lamp|$27.99','US · Mouse pad|$8.00']],
+[['Sales','£11,860','+18.2%'],['Orders','214','30 days'],['Listings','486','+32'],['Reply rate','100%','Same day'],'Net store activity','£8,420',['US · Custom necklace · 2 sold|$58.00','GB · Personalised mug|£14.50','US · Wedding sign|$34.00']],
+[['Net margin','37.7%','Demo store'],['Period','7 days','Shopify'],['Change','+24.8%','Net profit'],['Currency','USD','Sample data'],'Net profit','$17,222.14',['US · Corner lamp|$54.00','US · Light strip|$18.99','US · LED desk light|$32.00']]
+];
+function activate(type,id){all('[data-'+type+']').forEach(b=>b.setAttribute('aria-pressed',+b.dataset[type]===id))}
+function bind(type,fn){all('[data-'+type+']').forEach(b=>b.onclick=()=>fn(+b.dataset[type]))}
+function draw(id){
+ const d=data[id];activate('channel',id);
+ $('#metrics').innerHTML=d.slice(0,4).map(([label,v,sub])=>'<div class="tile"><div class="mini">'+label+'</div><strong class="value">'+v+'</strong><small>'+sub+'</small></div>').join('');
+ $('#plotTitle').textContent=d[4];$('#amount').textContent=d[5];
+ const path=[71,56,60,46,43,52,35,39,24,19,26,13,7].map((y,i)=>(i?'L':'M')+i*33.25+' '+(y+(i===12?0:Math.round(7*Math.sin(i*4+id*3))))).join(' ');
+ $('#trend').setAttribute('d',path);$('#shade').setAttribute('d',path+' L399 90 H0Z');
+ $('#feed').innerHTML=d[6].map(s=>{const [a,b]=s.split('|');return '<div class="line">'+a+'<b>'+b+'</b></div>'}).join('');
+ const source=id===4?'<a target="_blank" rel="noopener" href="https://demo.goprofit.io/">GoProfit demo ↗</a>':id===1||id===3?'<a target="_blank" rel="noopener" href="https://chawais.com/">Ch Awais demo ↗</a>':'Illustrative figures';
+ $('#dashSource').innerHTML=source+' · Sample trend and orders. No live store connected.';
+}
+draw(1);bind('channel',draw);
+function platform(i){activate('platform',i);all('.platform').forEach((el,j)=>el.hidden=i!==j)}
+bind('platform',platform);
+function handleHash(){
+ const i=all('.platform').findIndex(el=>el.id===location.hash.slice(1));
+ if(i>=0){platform(i);$('.platforms').scrollIntoView()}
+ if(location.hash==='#resume-section')$('#work').scrollIntoView();
+}
+window.addEventListener('hashchange',handleHash);handleHash();
+const steps=[["Launch","Check the account settings, delivery regions and return policies before publishing the first listing."],["Source","Compare supplier quotes, minimum orders and invoices against expected demand and fees."],["List","Match product details, photographs and variation options to the item a buyer will receive."],["Fulfil","Check stock, confirm dispatch and update the buyer with tracking details."],["Review","Compare returns, fees and advertising costs against the sale price before reordering."],["Protect","Keep records for each supplier and address marketplace notices promptly."]];
+bind('step',i=>{activate('step',i);$('#stepText').textContent=steps[i][1]});
+bind('topic',i=>{activate('topic',i);all('[data-category]').forEach(el=>el.hidden=!!i&&+el.dataset.category!==i)});
+const pause=$('#pause');
+function motion(paused){document.body.classList.toggle('paused',paused);pause.textContent=paused?'Play motion':'Pause motion';pause.setAttribute('aria-pressed',paused)}
+motion(matchMedia('(prefers-reduced-motion: reduce)').matches);
+pause.onclick=()=>motion(!document.body.classList.contains('paused'));
+const calc=$('#calculator');
+function calculate(){
+ const output=$('#output');
+ if(!calc.checkValidity()){output.textContent='Enter non-negative amounts with up to two decimals and a partner share between 0% and 100%.';return}
+ const [price,stock,ship,fees,ads,pct]=all('#calculator input').map(n=>Math.round(n.valueAsNumber*100));
+ const costs=stock+ship+fees+ads,net=price-costs,share=Math.round(Math.max(net,0)*pct/10000),margin=price?net/price*100:0;
+ const fmt=n=>(n/100).toLocaleString('en-GB',{style:'currency',currency:$('#currency').value});
+ output.innerHTML='<div class="label">Your balance per order</div><div class="large '+(net<0?'orange':'good')+'">'+fmt(net-share)+'</div><div class="meter"><i style="width:'+Math.max(0,margin)+'%"></i></div>'+
+ [['Total costs',fmt(costs)],['Profit before split',fmt(net)],['Net margin',price?margin.toFixed(2)+'%':'N/A'],['Partner share',fmt(share)]].map(([k,v])=>'<div class="line">'+k+'<b>'+v+'</b></div>').join('')+
+ '<p class="caption">Only positive profit is shared. Currency selection changes the unit without converting amounts.</p>'
+}
+calc.oninput=calculate;calc.onsubmit=e=>e.preventDefault();calc.onreset=()=>requestAnimationFrame(calculate);calculate();
+function clocks(){const now=new Date();all('[data-zone]').forEach(el=>el.textContent=now.toLocaleTimeString('en-GB',{timeZone:el.dataset.zone,hour:'2-digit',minute:'2-digit'}))}
+clocks();setInterval(clocks,15000);
+all('[data-copy]').forEach(b=>b.onclick=async()=>{try{await navigator.clipboard.writeText(b.dataset.copy);$('#copyStatus').textContent='Copied '+b.dataset.copy}catch{$('#copyStatus').textContent='Select and copy '+b.dataset.copy}});
+all('.card').forEach(card=>{
+  const dialog = document.getElementById(card.getAttribute('aria-controls'));
+  card.addEventListener('click',()=>{dialog.showModal(); dialog.scrollTop=0;});
+  dialog.querySelector('.close').addEventListener('click',()=>dialog.close());
+  dialog.querySelector('a').addEventListener('click',()=>dialog.close());
+  dialog.addEventListener('click',event=>{
+    const b=dialog.getBoundingClientRect();
+    if(event.clientX<b.left||event.clientX>b.right||event.clientY<b.top||event.clientY>b.bottom) dialog.close();
+  });
+});
+document.getElementById('year').textContent=new Date().getFullYear();
+</script>
 </body>
 </html>
-
-
-	<!-- WhatsApp Floating Button -->
-<a href="https://wa.me/447852555119" 
-   class="whatsapp-float" 
-   target="_blank" 
-   title="Chat with us on WhatsApp">
-   <img src="https://img.icons8.com/color/48/000000/whatsapp--v1.png" 
-        alt="WhatsApp" />
-</a>
-<a href="tel:+923051115093" class="cta-button" id="callBtn" aria-label="Call">
-  <svg class="phone-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="white" width="24px" height="24px">
-    <path d="M6.62 10.79a15.91 15.91 0 006.59 6.59l2.2-2.2a1 1 0 011.05-.24 11.36 11.36 0 003.58.57 1 1 0 011 1v3.61a1 1 0 01-1 1A17.91 17.91 0 013 5a1 1 0 011-1h3.6a1 1 0 011 1 11.36 11.36 0 00.57 3.58 1 1 0 01-.24 1.05l-2.31 2.16z"/>
-  </svg>
-</a>
-
-<style>
-  .cta-button {
-    position: fixed;
-    bottom: 20px;
-    left: 20px;
-    background-color: #000000;
-    padding: 15px;
-    border-radius: 50%;
-    text-decoration: none;
-    box-shadow: 0 4px 8px rgba(0,0,0,0.3);
-    transition: background-color 0.3s ease, box-shadow 0.3s ease;
-    z-index: 9999;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    width: 60px;
-    height: 60px;
-  }
-
-  .cta-button:hover {
-    background-color: #333333;
-  }
-
-  .phone-icon {
-    width: 24px;
-    height: 24px;
-    fill: white;
-  }
-
-  /* Glow effect */
-  .glow {
-    box-shadow: 0 0 15px 5px #00ffcc, 0 0 10px 4px #00ffcc;
-  }
-</style>
-
-<script>
-  window.addEventListener('scroll', function () {
-    const btn = document.getElementById('callBtn');
-    btn.classList.add('glow');
-
-    // Remove glow after 2 seconds
-    clearTimeout(btn.glowTimeout);
-    btn.glowTimeout = setTimeout(() => {
-      btn.classList.remove('glow');
-    }, 2000);
-  });
-</script>
-
-
-
-
-
-
-
-<style>
-.whatsapp-float {
-    position: fixed;
-    bottom: 20px;
-    right: 20px;
-    z-index: 9999;
-    background-color: #25D366;
-    padding: 10px;
-    border-radius: 50%;
-    box-shadow: 0 4px 6px rgba(0,0,0,0.2);
-}
-.whatsapp-float img {
-    width: 40px;
-    height: 40px;
-}
-</style
-</html>
-
