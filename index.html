@@ -23,7 +23,7 @@ a,button,.panel{transition:color .2s,background-color .2s,transform .2s}
 a:hover{color:var(--hot)}
 :focus-visible{outline:3px solid var(--hot);outline-offset:3px}
 .wrap{width:min(1320px,93%);margin:auto}
-.flex,.brand,.btn,.links,.buttons,.badge,.flags,.tabs,.stats,.quick,.ticker,.group,.platforms,.actions,.card strong{display:flex;align-items:center}
+.flex,.brand,.btn,.links,.buttons,.badge,.flags,.tabs,.stats,.quick,.ticker,.group,.platforms,.actions{display:flex;align-items:center}
 .flex{justify-content:space-between;gap:10px}
 .buttons,.actions,.platforms{flex-wrap:wrap;gap:12px}
 h1,h2,h3,h4,p,figure,ul{margin:0}
@@ -97,9 +97,9 @@ figcaption a,.caption a,.textlink{color:var(--lav);text-decoration:underline;tex
 .group .flag{width:22px;height:13px}
 section.block{padding:clamp(62px,6vw,94px) 0;border-bottom:1px solid var(--thin)}
 .tint{background:linear-gradient(120deg,#5641c70a,transparent),var(--deep)}
-.grid,.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:36px}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:36px}
 .four{grid-template-columns:repeat(4,minmax(0,1fr))}
-.panel,.card,dialog{position:relative;border-radius:24px;border:1px solid var(--thin);padding:21px;background:linear-gradient(155deg,#7662e22b,transparent 65%),var(--card);box-shadow:inset 0 1px 1px #ffffff26,0 10px 22px #06051912;min-width:0}
+.panel,dialog{position:relative;border-radius:24px;border:1px solid var(--thin);padding:21px;background:linear-gradient(155deg,#7662e22b,transparent 65%),var(--card);box-shadow:inset 0 1px 1px #ffffff26,0 10px 22px #06051912;min-width:0}
 .panel p,.detail,li,dialog p{font-size:14px}
 .inset{background:var(--bg);box-shadow:inset 0 1px 5px #0003;margin:15px 0;padding:12px}
 .inset .line{font-size:12px;padding:7px 9px;background:var(--card2);border-radius:9px}
@@ -145,23 +145,24 @@ select{width:auto;max-width:100%}
 .meter{height:12px;border-radius:12px;overflow:hidden;margin:23px 0;background:var(--thin)}
 .meter i{display:block;background:var(--green);height:100%;transition:width .25s}
 
-.card{text-align:left;display:flex;flex-direction:column;gap:15px;padding:13px 13px 22px;align-items:stretch}
-.card:hover{transform:translateY(-4px)}
-.visual svg{display:block;width:100%;border-radius:14px}
-.card strong{justify-content:space-between;gap:8px;font-size:19px;margin:0 5px}
-.meta{padding:0 5px}
 dialog{margin:auto;color:var(--ink);width:min(92%,600px);max-height:86dvh;padding:clamp(20px,4vw,42px)}
 dialog::backdrop{background:#040314c9;backdrop-filter:blur(6px)}
 body:has(dialog[open]){overflow:hidden}
-dialog .row{display:flex;align-items:center;justify-content:space-between}
 .close{width:38px;height:38px;border-radius:50%;background:var(--card2);font-size:24px}
-dialog h2{font-size:clamp(27px,3vw,40px)}
-dialog ul{padding-left:18px;margin:16px 0}
-dialog .btn{margin-top:20px}
 .bio{align-items:center;grid-template-columns:40% 1fr;gap:6%}
 .photo{background:radial-gradient(ellipse at 50% 70%,#6058d2,#211948 73%);overflow:hidden;padding:0}
 .photo img{width:100%;height:auto;display:block}
 .bio p{margin-bottom:20px}
+.socials{display:flex;align-items:center;gap:10px;flex-wrap:wrap;width:fit-content;scroll-margin-top:70px}
+.socials .btn{height:46px;min-height:0;min-width:46px;padding:0;justify-content:center;gap:8px;border-radius:50%;color:var(--ink);transition:transform .2s,border-color .2s,box-shadow .2s}
+.socials .btn:first-child{border-radius:25px;padding-inline:16px}
+.socials svg{display:block;width:21px;height:21px;fill:currentColor}
+.socials .btn:is(:hover,:focus-visible){transform:translateY(-3px);border-color:var(--accent);box-shadow:0 5px 18px color-mix(in srgb,var(--accent) 23%,transparent)}
+.socials .btn:is(:hover,:focus-visible) svg{color:var(--accent)}
+.light .socials .btn:is(:hover,:focus-visible) svg{color:var(--ink)}
+@media(max-width:790px){.socials{gap:7px}.socials .btn{min-width:44px;height:44px}.socials .btn:first-child{padding-inline:12px;font-size:13px}}
+@media(max-width:390px){.socials span{display:none}.socials .btn:first-child{padding:0}}
+
 .markets{display:grid;grid-template-columns:repeat(5,1fr);margin-top:32px;gap:12px}
 .markets strong{display:block;font-size:24px;margin-top:12px}
 .markets .flag{margin-right:8px}
@@ -209,8 +210,8 @@ h1{font-size:clamp(36px,7.4vw,58px)}
 .lead{max-width:100%}
 .stats b{display:inline}
 .hero figure{max-width:560px;width:100%;justify-self:center}
-.grid:not(.four),.cards,.two:not(.bio){grid-template-columns:1fr;gap:18px}
-.grid:not(.four),.cards{max-width:650px;margin-inline:auto}
+.grid:not(.four),.two:not(.bio){grid-template-columns:1fr;gap:18px}
+.grid:not(.four){max-width:650px;margin-inline:auto}
 .faq .platforms{margin-top:18px}
 .process,.markets{grid-template-columns:repeat(3,1fr)}
 .foot{grid-template-columns:1fr 1fr}
@@ -408,7 +409,7 @@ h1{font-size:clamp(36px,7.4vw,58px)}
 <symbol id="PK" viewBox="0 0 30 16"><path fill="white" d="M0 0h30v16H0z"/><path fill="#086434" d="M7 0h23v16H7z"/><circle fill="white" cx="18" cy="8" r="5"/><circle fill="#086434" cx="20" cy="6.5" r="4.6"/><path fill="#fff" d="m21 4 1 1 1.5-.4-.8 1.4.8 1.6-1.5-.7-1.3.8.2-1.6-1-1z"/></symbol>
 </defs></svg>
 <header><div class="wrap flex bar"><a class="brand" href="#home-section" aria-label="Awais Hameed home"><svg viewBox="0 0 54 48" aria-hidden="true"><rect width="54" height="48" rx="13" fill="#09091f"/><path d="M6 33C4 7 41 0 48 26" stroke="#238dff" stroke-width="2" fill="none"/><path d="m9 33 12-19h4l11 19h-6l-7-12-7 12z" fill="#32a2ff"/><path fill="none" stroke="#faf8ff" stroke-width="4" d="M29 16v17m1-9h11m0-8v17"/><path d="M16 36h20" stroke="#ff9042" stroke-width="2"/></svg><strong>AWAIS HAMEED<small>E-COMMERCE SPECIALIST</small></strong></a>
-<nav id="nav" class="links" aria-label="Main"><a href="#partnership">How it works</a><a href="#services">Services</a><a href="#work">My work</a><a href="#about-section">About</a><a href="#reinstatement">Reinstatement</a></nav>
+<nav id="nav" class="links" aria-label="Main"><a href="#partnership">How it works</a><a href="#services">Services</a><a href="#about-section">About</a><a href="#reinstatement">Reinstatement</a></nav>
 <div class="quick"><button id="theme" class="square" aria-label="Toggle light and dark theme">☼</button><a href="#profit" class="btn secondary">▥ &nbsp; Profit calculator</a><a href="#contact-section" class="btn primary">Store review</a><button id="menu" class="square" aria-expanded="false" aria-controls="nav" aria-label="Toggle navigation">☰</button></div>
 </div></header>
 <main id="main">
@@ -429,7 +430,7 @@ h1{font-size:clamp(36px,7.4vw,58px)}
 <path d="M0 15H400M0 45H400M0 75H400" stroke="var(--thin)" fill="none"/>
 <path id="shade" fill="url(#fade)"/><path pathLength="1" id="trend" stroke="#ff883a" stroke-width="2.5" fill="none"/><circle id="point" r="4" fill="#ff993c" cx="399" cy="7"/></svg></div>
 <div id="feed"></div></div></div>
-<figcaption id="dashSource"></figcaption></figure>
+<figcaption>Sample figures and orders · No live store connected.</figcaption></figure>
 </div></section>
 <div class="rail" aria-label="Illustrative activity"><div class="ticker"><div class="group"><span><svg class="flag" aria-hidden="true"><use href="#UK"/></svg><b>Manchester</b>Order packed</span><span><svg class="flag" aria-hidden="true"><use href="#USA"/></svg><b>Austin</b>Delivery confirmed</span><span><svg class="flag" aria-hidden="true"><use href="#DE"/></svg><b>Hamburg</b>Tracking added</span><span><svg class="flag" aria-hidden="true"><use href="#AU"/></svg><b>Brisbane</b>Order shipped</span><span><svg class="flag" aria-hidden="true"><use href="#UK"/></svg><b>Leeds</b>Buyer reply sent</span><span><svg class="flag" aria-hidden="true"><use href="#USA"/></svg><b>Portland</b>Stock updated</span></div><div class="group" aria-hidden="true"><span><svg class="flag" aria-hidden="true"><use href="#UK"/></svg><b>Manchester</b>Order packed</span><span><svg class="flag" aria-hidden="true"><use href="#USA"/></svg><b>Austin</b>Delivery confirmed</span><span><svg class="flag" aria-hidden="true"><use href="#DE"/></svg><b>Hamburg</b>Tracking added</span><span><svg class="flag" aria-hidden="true"><use href="#AU"/></svg><b>Brisbane</b>Order shipped</span><span><svg class="flag" aria-hidden="true"><use href="#UK"/></svg><b>Leeds</b>Buyer reply sent</span><span><svg class="flag" aria-hidden="true"><use href="#USA"/></svg><b>Portland</b>Stock updated</span></div></div></div>
 <section class="block" id="partnership"><div class="wrap"><div class="label">How the partnership works</div>
@@ -440,7 +441,7 @@ h1{font-size:clamp(36px,7.4vw,58px)}
 <article class="panel motionCard"><div class="miniature"><div class="mini flex">Today · Office desk<b class="good">● Demo</b></div><div class="entry tick">Orders dispatched<b>14</b></div><div class="entry tick">Buyer replies<b>9</b></div><div class="entry tick">Listings published<b>6</b></div><div class="entry tick">Account health<b><span class="good">Good</span></b></div></div><span class="mini">02</span><h3>Daily store operations</h3><p>I manage sourcing, listings, dispatch, returns and buyer messages, and check for account issues.</p></article>
 <article class="panel motionCard"><div class="miniature"><div class="mini flex">Partner dashboard<b class="good">● Demo</b></div><div class="snapshot"><div><span class="mini">Orders</span><strong>312</strong></div><div><span class="mini">Net profit</span><strong>£2,840</strong></div><div class="spark"><i style="height:36%;--i:0"></i><i style="height:52%;--i:1"></i><i style="height:44%;--i:2"></i><i style="height:65%;--i:3"></i><i style="height:59%;--i:4"></i><i style="height:81%;--i:5"></i><i style="height:100%;--i:6"></i></div></div><div class="entry ">Purchase £18.40<b><span class="signal"><i>Pending</i><b>Verified</b></span></b></div></div><span class="mini">03</span><h3>See where money goes</h3><p>Compare purchases, orders and profit in one report. You can check each cost against the supplier invoice.</p></article>
 <article class="panel motionCard"><div class="miniature"><div class="mini flex">Order #2291 · Moon lamp</div><div class="receipt"><div class="entry ">Sale<b>£14.99</b></div><div class="entry ">Stock & postage<b>−£6.20</b></div><div class="entry ">Platform fees<b>−£2.25</b></div><div class="entry ">Net profit<b>£6.54</b></div></div><div class="entry credit">Your share<b><span class="signal"><i>Pending</i><b>Credited</b></span></b></div></div><span class="mini">04</span><h3>Agree on the split</h3><p>We put the percentage in writing and deduct agreed costs before we calculate each share.</p></article>
-</div><p class="caption">Illustrations from <a href="https://chawais.com/" target="_blank" rel="noopener">Ch Awais’s public examples ↗</a>. These figures belong to the reference site and do not represent my clients’ results.</p>
+</div>
 <div class="shelf"><div class="flex"><span class="label">Sample listings</span><button class="chip" id="pause">Pause motion</button></div>
 <div class="ticker"><div class="group"><div class="product">Moon lamp<span>eBay<strong>£14.99</strong></span></div><div class="product">USB-C cable<span>Amazon<strong>£5.49</strong></span></div><div class="product">Corner floor lamp<span>Shopify<strong>$54.00</strong></span></div><div class="product">Custom necklace<span>Etsy<strong>$29.00</strong></span></div><div class="product">Tablet stylus<span>Walmart<strong>$15.99</strong></span></div><div class="product">Egg poacher<span>eBay<strong>£6.99</strong></span></div><div class="product">Wireless mouse<span>Amazon<strong>£6.99</strong></span></div><div class="product">Personalised mug<span>Etsy<strong>£14.50</strong></span></div></div><div class="group" aria-hidden="true"><div class="product">Moon lamp<span>eBay<strong>£14.99</strong></span></div><div class="product">USB-C cable<span>Amazon<strong>£5.49</strong></span></div><div class="product">Corner floor lamp<span>Shopify<strong>$54.00</strong></span></div><div class="product">Custom necklace<span>Etsy<strong>$29.00</strong></span></div><div class="product">Tablet stylus<span>Walmart<strong>$15.99</strong></span></div><div class="product">Egg poacher<span>eBay<strong>£6.99</strong></span></div><div class="product">Wireless mouse<span>Amazon<strong>£6.99</strong></span></div><div class="product">Personalised mug<span>Etsy<strong>£14.50</strong></span></div></div></div></div></div></section>
 <section class="block tint" id="services"><div class="wrap"><div class="label">Ways to work together</div>
@@ -482,10 +483,10 @@ h1{font-size:clamp(36px,7.4vw,58px)}
 <div class="columns"><i style="--i:0;height:43%" data-day="30 Aug"></i><i style="--i:1;height:48%" data-day="31 Aug"></i><i style="--i:2;height:28%" data-day="1 Sep"></i><i style="--i:3;height:61.5%" data-day="2 Sep"></i><i style="--i:4;height:45%" data-day="3 Sep"></i><i style="--i:5;height:22.5%" data-day="4 Sep"></i><i style="--i:6;height:38.5%" data-day="5 Sep"></i><i style="--i:7;height:36%" data-day="6 Sep"></i><i style="--i:8;height:34%" data-day="7 Sep"></i><i style="--i:9;height:57.5%" data-day="8 Sep"></i><i style="--i:10;height:64%" data-day="9 Sep"></i><i style="--i:11;height:36%" data-day="10 Sep"></i><i style="--i:12;height:46.5%" data-day="11 Sep"></i><i style="--i:13;height:53.5%" data-day="12 Sep"></i><i style="--i:14;height:51.5%" data-day="13 Sep"></i><i style="--i:15;height:55.5%" data-day="14 Sep"></i><i style="--i:16;height:53%" data-day="15 Sep"></i><i style="--i:17;height:30%" data-day="16 Sep"></i><i style="--i:18;height:75%" data-day="17 Sep"></i><i style="--i:19;height:68.5%" data-day="18 Sep"></i><i style="--i:20;height:47.5%" data-day="19 Sep"></i><i style="--i:21;height:41%" data-day="20 Sep"></i><i style="--i:22;height:50%" data-day="21 Sep"></i><i style="--i:23;height:64%" data-day="22 Sep"></i><i style="--i:24;height:55.5%" data-day="23 Sep"></i><i style="--i:25;height:46.5%" data-day="24 Sep"></i><i style="--i:26;height:39.5%" data-day="25 Sep"></i><i style="--i:27;height:50%" data-day="26 Sep"></i><i style="--i:28;height:55.5%" data-day="27 Sep"></i><i style="--i:29;height:67%" data-day="28 Sep"></i><i style="--i:30;height:14.5%" data-day="29 Sep"></i></div><div class="dates"><span>30 Aug</span><span>6 Sep</span><span>13 Sep</span><span>20 Sep</span><span>27 Sep</span></div></div>
 <div class="totals"><div><span class="mini">Today</span><strong>£28.55</strong></div><div><span class="mini">7 days</span><strong>£653.48</strong></div><div><span class="mini">90 days</span><strong>£4,822.10</strong></div></div>
 <div class="flex"><span class="mini">29 Sep · 9.47am BST</span><button type="button" class="btn" data-proof="3" aria-haspopup="dialog" aria-label="View original for UK store 03"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 2h8l5 5v15H6zM14 2v6h5M9 13h7m-7 4h7"/></svg>View original</button></div></article></div>
-<p class="caption">Source · <a href="https://chawais.com/#results" target="_blank" rel="noopener">Ch Awais, eBay UK</a>. Sales include postage and sales tax. Daily bar heights are approximate, redrawn from the supplied screenshots. The periods overlap and should not be added together.</p>
+
 <div class="two calc">
-<div class="panel"><div class="label">Shopify · Public demo</div><h3>Example profit dashboard</h3><div class="large good">$17,222.14</div><p>Net profit · Seven-day demo snapshot</p><div class="meter"><i style="width:37.7%"></i></div><div class="line">Net margin<b>37.7%</b></div><div class="line">Change vs prior period<b>+24.8%</b></div><p class="caption">Sample data from <a href="https://demo.goprofit.io/" target="_blank" rel="noopener">GoProfit ↗</a>. The public demo can change over time.</p></div>
-<div class="panel"><div class="label">eBay UK · External case</div><h3>When a payout is on hold</h3><p>In this published MC011 case, eBay asked the seller for purchase records. The seller supplied evidence and eBay lifted the hold.</p><div class="line">Monthly item limit<b>5,000</b></div><div class="line">Monthly sales limit<b>£36,844.63</b></div><p class="caption">Limits are separate from earnings. <a href="https://chawais.com/#results" target="_blank" rel="noopener">See the case on Ch Awais ↗</a></p></div>
+<div class="panel"><div class="label">Shopify · Public demo</div><h3>Example profit dashboard</h3><div class="large good">$17,222.14</div><p>Net profit · Seven-day demo snapshot</p><div class="meter"><i style="width:37.7%"></i></div><div class="line">Net margin<b>37.7%</b></div><div class="line">Change vs prior period<b>+24.8%</b></div></div>
+<div class="panel"><div class="label">eBay UK · External case</div><h3>When a payout is on hold</h3><p>In this published MC011 case, eBay asked the seller for purchase records. The seller supplied evidence and eBay lifted the hold.</p><div class="line">Monthly item limit<b>5,000</b></div><div class="line">Monthly sales limit<b>£36,844.63</b></div></div>
 </div></div></section>
 <section id="profit" class="block"><div class="wrap"><div class="label">Interactive profit dashboard</div><h2>What do you keep <em>per order?</em></h2>
 <p>Enter your price after discounts and refunds. Use the same currency for every cost. The calculator runs in your browser.</p>
@@ -496,60 +497,18 @@ h1{font-size:clamp(36px,7.4vw,58px)}
 <button class="btn" type="reset">Reset example</button></form>
 <div class="panel" aria-live="polite" id="output"></div>
 </div></div></section>
-<section class="block tint" id="work"><div class="wrap"><div class="label">My work</div><h2>Projects from <em>my desk.</em></h2><p>Explore the product checks, sourcing decisions and storefront planning behind my work.</p>
-<div class="cards">
-<button type="button" class="card" aria-haspopup="dialog" aria-controls="project-0">
-<span class="visual"><svg viewBox="0 0 400 300" aria-hidden="true"><rect width="400" height="300" fill="#ff9a4b"/><g transform="translate(0 5)" stroke="#191919" stroke-width="4" stroke-linejoin="round"><path fill="#fff5e3" d="M70 88 183 31l111 54-113 58z"/><path fill="#e7b580" d="m70 88 111 55v123L70 206Z"/><path d="m181 143 113-58v119l-113 62z" fill="#cf8752"/><path fill="#191919" d="m117 64 29-14 111 54v46l-28 14v-46z"/><path d="m87 177 45 22m-45-11 31 15" stroke-width="7"/></g><g transform="rotate(-10 278 170)"><path d="m302 194 40 53" stroke="#191919" stroke-width="23" stroke-linecap="round"/><circle cx="272" cy="155" r="57" fill="#fcf5e1" stroke="#191919" stroke-width="13"/><path d="m242 174 19-21 16 10 24-28m-21 0h21v20" fill="none" stroke="#ff8036" stroke-width="8"/></g></svg></span>
-<span class="meta">Amazon UK · Wholesale</span>
-<strong>Screening an FBA product<svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></strong>
-</button>
-<dialog id="project-0" aria-labelledby="title-0">
-<div class="row"><span class="meta">Amazon UK · Wholesale</span><button type="button" class="close" aria-label="Close project">×</button></div>
-<h2 id="title-0">Screening an FBA product</h2>
-<p>A low supplier price can hide a risky buy. For my UK wholesale shortlist, I first check whether independent sellers have a realistic chance of making a sale.</p>
-<h3>My initial checks</h3>
-<ul><li>Start with a Buy Box price of £15–£80, a sales rank under 100,000 and at least three FBA sellers.</li><li>Check whether Amazon sells the item and look at 90 days of price and stock history in Keepa.</li><li>Compare the supplier quote with the selling price after fees, inbound shipping and applicable VAT. Flag any resale restrictions.</li></ul>
-<p>The shortlist shows which items need a supplier quote, which need another check and which to drop.</p>
-<a class="btn" href="#contact-section">Discuss a similar project <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a>
-</dialog>
-<button type="button" class="card" aria-haspopup="dialog" aria-controls="project-1">
-<span class="visual"><svg viewBox="0 0 400 300" aria-hidden="true"><rect width="400" height="300" fill="#ded9ce"/><g transform="rotate(-10 200 150)"><rect x="100" y="44" width="200" height="235" rx="9" fill="#171717"/><rect x="88" y="32" width="200" height="235" rx="9" fill="#fffdf5" stroke="#171717" stroke-width="3"/><rect x="145" y="20" width="86" height="26" rx="7" fill="#171717"/><text x="111" y="92" font-size="27" font-family="Arial" font-weight="bold" letter-spacing="-1">Trade terms</text><path stroke="#171717" stroke-width="5" d="M111 111h155m-155 28h17m13 0h93m-123 26h17m13 0h115m-145 26h17m13 0h60m-90 26h17m13 0h73"/></g><g transform="rotate(10 285 204)"><circle cx="285" cy="204" r="57" fill="#ff8036"/><path d="m254 204 21 21 40-45" fill="none" stroke="#fff" stroke-width="12"/></g></svg></span>
-<span class="meta">UK sourcing · Trade accounts</span>
-<strong>Checking supplier terms<svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></strong>
-</button>
-<dialog id="project-1" aria-labelledby="title-1">
-<div class="row"><span class="meta">UK sourcing · Trade accounts</span><button type="button" class="close" aria-label="Close project">×</button></div>
-<h2 id="title-1">Checking supplier terms</h2>
-<p>A pet distributor looked promising until I checked its delivery and channel requirements. I reviewed the application terms before spending time on a price list.</p>
-<h3>What changed the decision</h3>
-<ul><li>The distributor required registered business premises and ruled out residential deliveries.</li><li>The delivery address needed access for a 15-tonne vehicle.</li><li>Online applicants needed a live transactional website. Selling exclusively through third-party marketplaces did not qualify.</li></ul>
-<p>I flagged the supplier as conditional. The next step was to confirm the premises and sales channels before applying.</p>
-<a class="btn" href="#contact-section">Discuss a similar project <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a>
-</dialog>
-<button type="button" class="card" aria-haspopup="dialog" aria-controls="project-2">
-<span class="visual"><svg viewBox="0 0 400 300" aria-hidden="true"><defs><radialGradient id="light"><stop stop-color="#ffcdc1"/><stop offset=".38" stop-color="#fc5134"/><stop offset="1" stop-color="#201923"/></radialGradient></defs><rect width="400" height="300" fill="#221f25"/><rect width="400" height="300" fill="url(#light)"/><path d="M200 0v216L0 270V0" fill="#220e18" opacity=".29"/><path fill="#16141b" d="m0 270 200-54 200 54v30H0z"/><path fill="none" stroke="#0b0c12" stroke-linecap="round" stroke-width="10" d="M201 47v195l-62 23m62-23 62 23"/><path stroke="#ffeddf" stroke-linecap="round" stroke-width="5" d="M201 46v189"/><g transform="translate(269 46) rotate(8)"><rect width="88" height="118" rx="10" fill="#fffbf2"/><path d="M15 22h56M15 33h40" stroke="#171717" stroke-width="5"/><circle cx="21" cy="59" r="7" fill="#ff8036"/><circle cx="43" cy="59" r="7" fill="#5346be"/><circle cx="65" cy="59" r="7" fill="#266b44"/><rect x="12" y="81" width="64" height="24" rx="12" fill="#171717"/><path d="M38 93h12m-6-6v12" stroke="white" stroke-width="2"/></g></svg></span>
-<span class="meta">Shopify · Store concept</span>
-<strong>A corner lamp storefront<svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></strong>
-</button>
-<dialog id="project-2" aria-labelledby="title-2">
-<div class="row"><span class="meta">Shopify · Store concept</span><button type="button" class="close" aria-label="Close project">×</button></div>
-<h2 id="title-2">A corner lamp storefront</h2>
-<p>For a US store concept, I planned a mobile product page for an RGB corner lamp. I used questions from similar products to decide what buyers should see before adding it to their cart.</p>
-<h3>Product page decisions</h3>
-<ul><li>Lead with a room scene so shoppers can judge the scale and light effect. Describe it as accent lighting.</li><li>Separate app and remote control options. Confirm plug type for each variant before publishing.</li><li>Explain pairing and setup in a short FAQ. Leave out RGBIC effects until the supplier confirms support.</li></ul>
-<p>The result is a product page brief covering imagery, options and setup guidance for the store build.</p>
-<a class="btn" href="#contact-section">Discuss a similar project <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a>
-</dialog>
-</div>
-</div>
-</section>
-
 <section id="about-section" class="block"><div class="wrap two bio">
 <div class="panel photo"><img src="images/aifaceswap-a9f09e60cbb9ed7f9a755546780fb526-fotor-bg-remover-20250401142248.png" loading="lazy" alt="Awais Hameed" width="500" height="500"></div>
 <div><div class="label">Who manages your store</div><h2>Awais Hameed<br><em>Lahore, Pakistan.</em></h2>
 <p>I work in Amazon UK wholesale and help sellers set up and run online stores. My first question when I review a product is whether I would buy the stock with my own money.</p>
 <p>I check demand and seller competition in Keepa, compare supplier terms and calculate what remains after fees. For a Shopify launch, I also look at how easily a buyer can find the right product and complete checkout.</p>
-<a class="btn" style="width:fit-content" href="https://www.linkedin.com/in/awais-hameed093/" target="_blank" rel="noopener">Connect on LinkedIn ↗</a></div>
+<nav class="socials" aria-label="Social links" id="socials">
+<a class="btn" href="https://www.linkedin.com/in/awais-hameed093/" aria-label="LinkedIn" title="LinkedIn" style="--accent:#63b5ff" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 2h16a2 2 0 0 1 2 2v16a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2Z M5 9v10h3V9zm1.5-4.9a1.75 1.75 0 1 0 0 3.5 1.75 1.75 0 1 0 0-3.5ZM10 9v10h3v-5.3c0-3.2 3.3-3 3.3 0V19h3v-6.2c0-4.6-4.4-5.1-6.4-2.5V9Z" fill-rule="evenodd"/></svg><span>LinkedIn</span></a>
+<a class="btn" href="https://www.facebook.com/profile.php?id=61564652276878" aria-label="Facebook" title="Facebook" style="--accent:#699fff" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22.5 12A10.5 10.5 0 1 0 10.4 22.4V15H7.8v-3h2.6V9.7q0-4.1 4.2-4.1l2.4.2v2.7h-1.5q-1.8 0-1.8 1.7V12h3.1l-.5 3h-2.6v7.4A10.5 10.5 0 0 0 22.5 12Z"/></svg></a>
+<a class="btn" href="https://x.com/awaisHameed093" aria-label="X" title="X" style="--accent:var(--ink)" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" d="M2 2h6.2l5.1 6.9L19.4 2h2.1l-7.2 8.2L22.9 22h-6.2l-5.5-7.5L4.6 22H2.4l7.8-8.8zM5.2 3.6l12.3 16.8h2.2L7.4 3.6z"/></svg></a>
+<a class="btn" href="https://github.com/Awais-Hameed" aria-label="GitHub" title="GitHub" style="--accent:#b7a2ff" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1.2a11 11 0 0 0-3.5 21.4c.6.1.8-.2.8-.6v-2.1c-3.2.7-3.9-1.4-3.9-1.4-.5-1.3-1.2-1.6-1.2-1.6-1-.7.1-.7.1-.7 1.1.1 1.7 1.2 1.7 1.2 1 1.7 2.5 1.2 3.3.9.1-.7.4-1.2.7-1.5-2.6-.3-5.2-1.3-5.2-5.5 0-1.2.4-2.2 1.1-3-.1-.3-.5-1.5.1-3.1 0 0 .9-.3 3.1 1.1a10.6 10.6 0 0 1 5.8 0c2.2-1.4 3.1-1.1 3.1-1.1.6 1.6.2 2.8.1 3.1.7.8 1.1 1.8 1.1 3 0 4.2-2.6 5.2-5.2 5.5.5.4.8 1.1.8 2.2v3c0 .4.2.7.8.6A11 11 0 0 0 12 1.2Z"/></svg></a>
+<a class="btn" href="https://wa.me/923236558046?text=Hi%20Awais%2C%20I%27d%20like%20to%20discuss%20my%20store." aria-label="WhatsApp" title="WhatsApp" style="--accent:#48e89f" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 32 32" aria-hidden="true"><path fill-rule="evenodd" d="M3 29l1.9-7A13 13 0 1 1 10 27zm3.3-3.3 4-1.1a10.6 10.6 0 1 0-3-3.1z"/><path d="M11 9q-4 3 2 10 7 6 10 2l.3-2-4.4-2-1.7 2q-3-1-4.6-4.4l1.7-2-1.9-3.7z"/></svg></a>
+</nav></div>
 </div></section>
 <section class="block tint" id="markets"><div class="wrap"><div class="label">Market time zones</div><h2>Plan a call <em>across time zones.</em></h2><div class="markets">
 <div class="panel"><svg class="flag" aria-hidden="true"><use href="#PK"/></svg>Lahore<strong data-zone="Asia/Karachi"></strong></div><div class="panel"><svg class="flag" aria-hidden="true"><use href="#UK"/></svg>London<strong data-zone="Europe/London"></strong></div><div class="panel"><svg class="flag" aria-hidden="true"><use href="#USA"/></svg>New York<strong data-zone="America/New_York"></strong></div><div class="panel"><svg class="flag" aria-hidden="true"><use href="#AU"/></svg>Sydney<strong data-zone="Australia/Sydney"></strong></div><div class="panel"><svg class="flag" aria-hidden="true"><use href="#DE"/></svg>Berlin<strong data-zone="Europe/Berlin"></strong></div></div></div></section>
@@ -562,7 +521,7 @@ h1{font-size:clamp(36px,7.4vw,58px)}
 </main>
 <dialog id="proof" aria-labelledby="proofTitle"><div class="flex"><strong id="proofTitle"></strong><button class="close" aria-label="Close screenshot">×</button></div><img id="originalImage" alt=""></dialog>
 <footer><div class="wrap"><div class="foot"><div><a class="brand" href="#home-section" aria-label="Awais Hameed home"><svg viewBox="0 0 54 48" aria-hidden="true"><rect width="54" height="48" rx="13" fill="#09091f"/><path d="M6 33C4 7 41 0 48 26" stroke="#238dff" stroke-width="2" fill="none"/><path d="m9 33 12-19h4l11 19h-6l-7-12-7 12z" fill="#32a2ff"/><path fill="none" stroke="#faf8ff" stroke-width="4" d="M29 16v17m1-9h11m0-8v17"/><path d="M16 36h20" stroke="#ff9042" stroke-width="2"/></svg><strong>AWAIS HAMEED<small>E-COMMERCE SPECIALIST</small></strong></a><h3>Store operations<br><em>and profit tracking.</em></h3></div>
-<div><span class="mini">Explore</span><a href="#partnership">How it works</a><a href="#process">Workflow</a><a href="#work">My work</a><a href="#about-section">About</a><a href="#faq">FAQ</a></div>
+<div><span class="mini">Explore</span><a href="#partnership">How it works</a><a href="#process">Workflow</a><a href="#about-section">About</a><a href="#faq">FAQ</a></div>
 <div><span class="mini">Services</span><a href="#management">Management</a><a href="#setup">Store setup</a><a href="#reinstatement">Reinstatement</a><a href="#shopify">Shopify</a></div>
 <div><span class="mini">Contact</span><a href="https://wa.me/923236558046?text=Hi%20Awais%2C%20I%27d%20like%20to%20discuss%20my%20store.">+92 323 6558046</a><a href="mailto:connect@awaishameedllc.online">connect@awaishameedllc.online</a><a class="btn" href="#profit">Profit calculator →</a></div></div>
 <div class="flex bottom caption"><span>© <span id="year">2027</span> Awais Hameed · Lahore, Pakistan</span><a href="#home-section">Back to top ↑</a></div>
@@ -597,8 +556,6 @@ function draw(id){
  const path=[71,56,60,46,43,52,35,39,24,19,26,13,7].map((y,i)=>(i?'L':'M')+i*33.25+' '+(y+(i===12?0:Math.round(7*Math.sin(i*4+id*3))))).join(' ');
  $('#trend').setAttribute('d',path);$('#trend').getAnimations().forEach(a=>{a.cancel();a.play()});$('#shade').setAttribute('d',path+' L399 90 H0Z');
  $('#feed').innerHTML=d[6].map(s=>{const [a,b]=s.split('|');return '<div class="line">'+a+'<b>'+b+'</b></div>'}).join('');
- const source=id===4?'<a target="_blank" rel="noopener" href="https://demo.goprofit.io/">GoProfit demo ↗</a>':id===1||id===3?'<a target="_blank" rel="noopener" href="https://chawais.com/">Ch Awais demo ↗</a>':'Illustrative figures';
- $('#dashSource').innerHTML=source+' · Sample trend and orders. No live store connected.';
 }
 draw(1);bind('channel',draw);
 function platform(i){activate('platform',i);all('.platform').forEach((el,j)=>el.hidden=i!==j)}
@@ -606,7 +563,7 @@ bind('platform',platform);
 function handleHash(){
  const i=all('.platform').findIndex(el=>el.id===location.hash.slice(1));
  if(i>=0){platform(i);$('.platforms').scrollIntoView()}
- if(location.hash==='#resume-section')$('#work').scrollIntoView();
+ if(location.hash==='#resume-section')$('#about-section').scrollIntoView();
 }
 window.addEventListener('hashchange',handleHash);handleHash();
 bind('topic',i=>{activate('topic',i);all('[data-category]').forEach(el=>el.hidden=!!i&&+el.dataset.category!==i)});
@@ -629,16 +586,7 @@ calc.oninput=calculate;calc.onsubmit=e=>e.preventDefault();calc.onreset=()=>requ
 function clocks(){const now=new Date();all('[data-zone]').forEach(el=>el.textContent=now.toLocaleTimeString('en-GB',{timeZone:el.dataset.zone,hour:'2-digit',minute:'2-digit'}))}
 clocks();setInterval(clocks,15000);
 all('[data-copy]').forEach(b=>b.onclick=async()=>{try{await navigator.clipboard.writeText(b.dataset.copy);$('#copyStatus').textContent='Copied '+b.dataset.copy}catch{$('#copyStatus').textContent='Select and copy '+b.dataset.copy}});
-all('.card').forEach(card=>{
-  const dialog = document.getElementById(card.getAttribute('aria-controls'));
-  card.addEventListener('click',()=>{dialog.showModal(); dialog.scrollTop=0;});
-  dialog.querySelector('.close').addEventListener('click',()=>dialog.close());
-  dialog.querySelector('a').addEventListener('click',()=>dialog.close());
-  dialog.addEventListener('click',event=>{
-    const b=dialog.getBoundingClientRect();
-    if(event.clientX<b.left||event.clientX>b.right||event.clientY<b.top||event.clientY>b.bottom) dialog.close();
-  });
-});
+
 document.getElementById('year').textContent=new Date().getFullYear();
 
 // Re-run each small demonstration on entry and on deliberate pointer interaction.
